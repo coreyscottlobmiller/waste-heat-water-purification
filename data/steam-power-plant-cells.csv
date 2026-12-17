@@ -1,0 +1,1623 @@
+﻿worksheet,cell,saved_value,formula_text_without_equals,cell_type
+Steam Power Plant,A1,Steam Power Plant ,,s
+Steam Power Plant,F1,Description:,,s
+Steam Power Plant,W1,Boiler heat loss,,s
+Steam Power Plant,AB1,"Steam extraction (saturated, 5–10 bar) to reactor",,s
+Steam Power Plant,A2,"ENG215, S1: Project Two",,s
+Steam Power Plant,F2,"This worksheet contains the consolidated mass flow data from the final process iteration and forms the basis for the development of the power plant energy model. It is used to perform energy balance calculations, determine heat duties across process units, and evaluate the overall thermal requirements and efficiency of the system.",,s
+Steam Power Plant,O2,"The system operates as a combined heat and power (CHP) unit, simultaneously generating electrical energy and supplying process steam to the sodium silicate plant.",,s
+Steam Power Plant,W2,2.3180399999999999,19.317-(19.317*0.88),n
+Steam Power Plant,X2,Q_Loss (MW) due to 88% n,,s
+Steam Power Plant,AB2,(For reactor in Sodium  Sillicate plant),,s
+Steam Power Plant,AF2,4.5,,n
+Steam Power Plant,AG2,MW_Out,,s
+Steam Power Plant,AZ2,DOF Analysis:,,s
+Steam Power Plant,A3,The following excel function was carried out by:,,s
+Steam Power Plant,AF3,60808.35,,n
+Steam Power Plant,AG3,t/y,,s
+Steam Power Plant,AI3,Total energy removed,,s
+Steam Power Plant,AN3,Electrical Output to Plant,,s
+Steam Power Plant,AZ3,Unit,,s
+Steam Power Plant,BA3,Knowns:,,s
+Steam Power Plant,BG3,Unknowns:,,s
+Steam Power Plant,BL3,Equations:,,s
+Steam Power Plant,AG4,T(°K),,s
+Steam Power Plant,AI4,12.280000000000001,"SUM(AF2,AN4)",n
+Steam Power Plant,AN4,7.78,,n
+Steam Power Plant,AO4,W_out (MW),,s
+Steam Power Plant,AZ4,Boiler,,s
+Steam Power Plant,BA4,Q_in = 16.42 MW,,s
+Steam Power Plant,BG4,Flue gas flowrate (n_flue),,s
+Steam Power Plant,BL4,1. Energy balance:,,s
+Steam Power Plant,X5,Flue Gas Output Stream,,s
+Steam Power Plant,AF5,(5-10),,s
+Steam Power Plant,AG5,P (bar),,s
+Steam Power Plant,BA5,Boiler efficiency = 0.88,,s
+Steam Power Plant,BG5,Natural gas flowrate (n_CH4),,s
+Steam Power Plant,BL5,   Q = n_flue * Cp_mix * ΔT,,s
+Steam Power Plant,AF6,2750,,n
+Steam Power Plant,AG6,Ĥ (kJ/kg),,s
+Steam Power Plant,BA6,"Flue gas composition (CO2 0.14, H2O 0.25, N2 0.61)",,s
+Steam Power Plant,BL6,2. Stoichiometric relation:,,s
+Steam Power Plant,O7,Q_total = Q1 (power plant) + Q2 (water purification) + Q3 (environment),,s
+Steam Power Plant,Y7,21.689999999999998,O15-16.42,n
+Steam Power Plant,Z7,Q_out (MW),,s
+Steam Power Plant,BA7,ΔT = 800 K,,s
+Steam Power Plant,BL7,   n_flue = 4.5 * n_CH4,,s
+Steam Power Plant,O8,19.317,,n
+Steam Power Plant,P8,Q1 (MW),,s
+Steam Power Plant,Y8,577460,O16,n
+Steam Power Plant,Z8,t/y,,s
+Steam Power Plant,BA8,Cp_mix (from Table B.2),,s
+Steam Power Plant,A9,Mass flow data: Project 1,,s
+Steam Power Plant,O9,7.29,,n
+Steam Power Plant,P9,Q2 (MW,,s
+Steam Power Plant,Y9,0.66,,n
+Steam Power Plant,Z9,Kmol/s,,s
+Steam Power Plant,AZ9,DOF = 2 unknowns – 2 equations = 0 (solvable),,s
+Steam Power Plant,A10,"This allows us to determine the corresponding energy requirements of our system developed in Project One, including steam and electricity demands",,s
+Steam Power Plant,O10,11.5,,n
+Steam Power Plant,P10,Q3 (MW),,s
+Steam Power Plant,Y10,1,,n
+Steam Power Plant,Z10,% wt flue gas,,s
+Steam Power Plant,AV10,Heat removed,,s
+Steam Power Plant,A11,Stream,,s
+Steam Power Plant,B11,Description,,s
+Steam Power Plant,C11,Total Flow (t/y),,s
+Steam Power Plant,D11,SiO₂ (t/y),,s
+Steam Power Plant,E11,NaOH (t/y),,s
+Steam Power Plant,F11,H₂O (t/y),,s
+Steam Power Plant,G11,Product (t/y),,s
+Steam Power Plant,H11,Gas (t/y),,s
+Steam Power Plant,O11,38.106999999999999,SUM(O8:O10),n
+Steam Power Plant,P11,Q total (MW),,s
+Steam Power Plant,Y11,0.14000000000000001,,n
+Steam Power Plant,Z11,% wt CO2,,s
+Steam Power Plant,AV11,2.540000000000016,,n
+Steam Power Plant,AW11,Q_loss (MW),,s
+Steam Power Plant,AZ11,Turbine,,s
+Steam Power Plant,BA11,Steam input energy = 16.42 MW,,s
+Steam Power Plant,BG11,Electrical output (W_out),,s
+Steam Power Plant,BL11,1. Efficiency relation:,,s
+Steam Power Plant,A12,m1,,s
+Steam Power Plant,B12,Fresh Water,,s
+Steam Power Plant,C12,60808.35,,n
+Steam Power Plant,D12,0,,n
+Steam Power Plant,E12,0,,n
+Steam Power Plant,F12,60808.35,,n
+Steam Power Plant,G12,0,,n
+Steam Power Plant,H12,0,,n
+Steam Power Plant,Y12,0.25,,n
+Steam Power Plant,Z12,% wt H2O,,s
+Steam Power Plant,BA12,Turbine efficiency = 0.85,,s
+Steam Power Plant,BG12,Steam extraction energy,,s
+Steam Power Plant,BL12,   W_out = η * Q_in,,s
+Steam Power Plant,A13,m2,,s
+Steam Power Plant,B13,Fresh Silica,,s
+Steam Power Plant,C13,16895.599999999999,,n
+Steam Power Plant,D13,16895.599999999999,,n
+Steam Power Plant,E13,0,,n
+Steam Power Plant,F13,0,,n
+Steam Power Plant,G13,0,,n
+Steam Power Plant,H13,0,,n
+Steam Power Plant,O13,Flue Gas Input  Stream,,s
+Steam Power Plant,Y13,0.61,,n
+Steam Power Plant,Z13,% wt N2,,s
+Steam Power Plant,BL13,2. Energy balance:,,s
+Steam Power Plant,A14,m3,,s
+Steam Power Plant,B14,Fresh NaOH,,s
+Steam Power Plant,C14,10989.01,,n
+Steam Power Plant,D14,0,,n
+Steam Power Plant,E14,10989.01,,n
+Steam Power Plant,F14,0,,n
+Steam Power Plant,G14,0,,n
+Steam Power Plant,H14,0,,n
+Steam Power Plant,AA14,Steam Input,,s
+Steam Power Plant,AH14,Excess Steam output,,s
+Steam Power Plant,BL14,   Q_in = W_out + extracted steam + losses,,s
+Steam Power Plant,A15,m4,,s
+Steam Power Plant,B15,Reactor Feed,,s
+Steam Power Plant,C15,92424.14,,n
+Steam Power Plant,D15,20604.400000000001,,n
+Steam Power Plant,E15,10989.01,,n
+Steam Power Plant,F15,60830.74,,n
+Steam Power Plant,G15,0,,n
+Steam Power Plant,H15,0,,n
+Steam Power Plant,O15,38.11,,n
+Steam Power Plant,P15,Q_in (MW),,s
+Steam Power Plant,AZ15,DOF = 2 – 2 = 0 (solvable),,s
+Steam Power Plant,A16,m5,,s
+Steam Power Plant,B16,Reactor Outlet,,s
+Steam Power Plant,C16,87479.09,,n
+Steam Power Plant,D16,4120.88,,n
+Steam Power Plant,E16,0,,n
+Steam Power Plant,F16,58358.21,,n
+Steam Power Plant,G16,25000,,n
+Steam Power Plant,H16,0,,n
+Steam Power Plant,O16,577460,,n
+Steam Power Plant,P16,t/y,,s
+Steam Power Plant,AA16,16.989999999999998,,n
+Steam Power Plant,AB16,MW_IN,,s
+Steam Power Plant,AH16,2.5399999999999991,AA16-(AF2+AE26+AN4),n
+Steam Power Plant,AI16,Q (MW)_Out,,s
+Steam Power Plant,A17,m6,,s
+Steam Power Plant,B17,Product Stream,,s
+Steam Power Plant,C17,83333.33,,n
+Steam Power Plant,D17,0,,n
+Steam Power Plant,E17,0,,n
+Steam Power Plant,F17,58333.33,,n
+Steam Power Plant,G17,25000,,n
+Steam Power Plant,H17,0,,n
+Steam Power Plant,O17,19.317,,n
+Steam Power Plant,P17,Q_heat (MW) given to boiler,,s
+Steam Power Plant,AA17,101269,,n
+Steam Power Plant,AB17,t/y,,s
+Steam Power Plant,AH17,40461,,n
+Steam Power Plant,AI17,t/y,,s
+Steam Power Plant,AZ17,Condenser,,s
+Steam Power Plant,BA17,Inlet steam conditions (saturated),,s
+Steam Power Plant,BG17,Heat removed (Q_loss),,s
+Steam Power Plant,BL17,1. Energy balance:,,s
+Steam Power Plant,A18,m7,,s
+Steam Power Plant,B18,Gas Byproduct,,s
+Steam Power Plant,C18,4945.05,,n
+Steam Power Plant,D18,0,,n
+Steam Power Plant,E18,0,,n
+Steam Power Plant,F18,0,,n
+Steam Power Plant,G18,0,,n
+Steam Power Plant,H18,4945.05,,n
+Steam Power Plant,AB18,T(°K),,s
+Steam Power Plant,AI18,T(°K),,s
+Steam Power Plant,BA18,Outlet = saturated liquid,,s
+Steam Power Plant,BG18,Condensate flowrate,,s
+Steam Power Plant,BL18,Q_loss = m (h_in – h_out),,s
+Steam Power Plant,A19,m8,,s
+Steam Power Plant,B19,Wet Solids,,s
+Steam Power Plant,C19,4145.75,,n
+Steam Power Plant,D19,4120.88,,n
+Steam Power Plant,E19,0,,n
+Steam Power Plant,F19,24.87,,n
+Steam Power Plant,G19,0,,n
+Steam Power Plant,H19,0,,n
+Steam Power Plant,O19,1,,n
+Steam Power Plant,P19,% wt flue gas,,s
+Steam Power Plant,V19,Liquid water input,,s
+Steam Power Plant,AA19,(5-10),,s
+Steam Power Plant,AB19,P(bar),,s
+Steam Power Plant,AH19,0.1,,n
+Steam Power Plant,AI19,P(bar),,s
+Steam Power Plant,AQ19,Condensate return,,s
+Steam Power Plant,BL19,2. Mass balance:,,s
+Steam Power Plant,A20,m9,,s
+Steam Power Plant,B20,Purge (10%),,s
+Steam Power Plant,C20,414.58,,n
+Steam Power Plant,D20,412.09,,n
+Steam Power Plant,E20,0,,n
+Steam Power Plant,F20,2.4900000000000002,,n
+Steam Power Plant,G20,0,,n
+Steam Power Plant,H20,0,,n
+Steam Power Plant,O20,0.14000000000000001,,n
+Steam Power Plant,P20,% wt CO2,,s
+Steam Power Plant,V20,101269,,n
+Steam Power Plant,W20,t/y,,s
+Steam Power Plant,AA20,2750,,n
+Steam Power Plant,AB20,Ĥ (kJ/kg),,s
+Steam Power Plant,AH20,2400,,n
+Steam Power Plant,AI20,Ĥ (kJ/kg),,s
+Steam Power Plant,AQ20,40461,,n
+Steam Power Plant,AR20,t/y,,s
+Steam Power Plant,BL20,m_in = m_out,,s
+Steam Power Plant,A21,m10,,s
+Steam Power Plant,B21,Recycle (90%),,s
+Steam Power Plant,C21,3731.18,,n
+Steam Power Plant,D21,3708.79,,n
+Steam Power Plant,E21,0,,n
+Steam Power Plant,F21,22.39,,n
+Steam Power Plant,G21,0,,n
+Steam Power Plant,H21,0,,n
+Steam Power Plant,O21,0.25,,n
+Steam Power Plant,P21,% wt H2O,,s
+Steam Power Plant,W21,T(°K),,s
+Steam Power Plant,AA21,1,,n
+Steam Power Plant,AB21,(% wt) H20,,s
+Steam Power Plant,AH21,1,,n
+Steam Power Plant,AI21,(% wt) H20,,s
+Steam Power Plant,AR21,T(°K),,s
+Steam Power Plant,AZ21,DOF = 2 – 2 = 0 (solvable),,s
+Steam Power Plant,O22,0.61,,n
+Steam Power Plant,P22,% wt N2,,s
+Steam Power Plant,V22,8,,n
+Steam Power Plant,W22,P(bar),,s
+Steam Power Plant,AQ22,(0.1-0.2),,s
+Steam Power Plant,AR22,P(bar),,s
+Steam Power Plant,A23,Values for Enthalpy calculation from project 1:,,s
+Steam Power Plant,V23,430,,n
+Steam Power Plant,W23,Ĥ (kJ/kg),,s
+Steam Power Plant,AQ23,420,,n
+Steam Power Plant,AR23,Ĥ (kJ/kg),,s
+Steam Power Plant,AZ23,Pump,,s
+Steam Power Plant,BA23,Inlet liquid state,,s
+Steam Power Plant,BG23,Pump work (W_p),,s
+Steam Power Plant,BL23,1. Energy relation:,,s
+Steam Power Plant,A24,Stream,,s
+Steam Power Plant,B24,Description,,s
+Steam Power Plant,C24,Flow (t/y),,s
+Steam Power Plant,D24,Phase,,s
+Steam Power Plant,E24,T (°C),,s
+Steam Power Plant,F24,P (bar),,s
+Steam Power Plant,G24,h (kJ/kg),,s
+Steam Power Plant,O24,natural gas flow: 2.35 kg/s CH4,,s
+Steam Power Plant,V24,1,,n
+Steam Power Plant,W24,(% wt) H20,,s
+Steam Power Plant,AQ24,1,,n
+Steam Power Plant,AR24,(% wt) H20,,s
+Steam Power Plant,BA24,Pressure increase,,s
+Steam Power Plant,BL24,W_p = v ΔP,,s
+Steam Power Plant,A25,m1,,s
+Steam Power Plant,B25,Fresh water,,s
+Steam Power Plant,C25,60808.35,,n
+Steam Power Plant,D25,Liquid,,s
+Steam Power Plant,E25,25,,n
+Steam Power Plant,F25,1,,n
+Steam Power Plant,AE25,Turbine Mechanical Energy losses,,s
+Steam Power Plant,AL25,Saturated Liquid,,s
+Steam Power Plant,BL25,2. Mass balance:,,s
+Steam Power Plant,A26,m2,,s
+Steam Power Plant,B26,Silica feed,,s
+Steam Power Plant,C26,16895.599999999999,,n
+Steam Power Plant,D26,Solid,,s
+Steam Power Plant,E26,25,,n
+Steam Power Plant,F26,1,,n
+Steam Power Plant,AE26,2.17,,n
+Steam Power Plant,AF26,Q_out (MW) ,,s
+Steam Power Plant,AL26,101269,,n
+Steam Power Plant,AM26,t/y,,s
+Steam Power Plant,BL26,m_in = m_out,,s
+Steam Power Plant,A27,m3,,s
+Steam Power Plant,B27,NaOH feed,,s
+Steam Power Plant,C27,10989.01,,n
+Steam Power Plant,D27,Solid,,s
+Steam Power Plant,E27,25,,n
+Steam Power Plant,F27,1,,n
+Steam Power Plant,AM27,T(°K),,s
+Steam Power Plant,AZ27,DOF = 1 – 1 = 0 (solvable),,s
+Steam Power Plant,A28,m4,,s
+Steam Power Plant,B28,Reactor feed,,s
+Steam Power Plant,C28,92424.14,,n
+Steam Power Plant,D28,Mixture,,s
+Steam Power Plant,E28,100,,n
+Steam Power Plant,F28,10,,n
+Steam Power Plant,AL28,0.1,,n
+Steam Power Plant,AM28,P(bar),,s
+Steam Power Plant,AT28,Makeup Water Input,,s
+Steam Power Plant,A29,m5,,s
+Steam Power Plant,B29,Reactor outlet,,s
+Steam Power Plant,C29,87479.09,,n
+Steam Power Plant,D29,Mixture,,s
+Steam Power Plant,E29,150,,n
+Steam Power Plant,F29,10,,n
+Steam Power Plant,N29, Pump W_in,,s
+Steam Power Plant,AL29,420,,n
+Steam Power Plant,AM29,Ĥ (kJ/kg),,s
+Steam Power Plant,AT29,(From sea-water purification system),,s
+Steam Power Plant,AZ29,Mixer,,s
+Steam Power Plant,BA29,Condensate return flowrate,,s
+Steam Power Plant,BG29,Total water to boiler,,s
+Steam Power Plant,BL29,1. Mass balance:,,s
+Steam Power Plant,A30,m6,,s
+Steam Power Plant,B30,Product stream,,s
+Steam Power Plant,C30,83333.33,,n
+Steam Power Plant,D30,Liquid,,s
+Steam Power Plant,E30,120,,n
+Steam Power Plant,F30,5,,n
+Steam Power Plant,AL30,1,,n
+Steam Power Plant,AM30,(% wt) H20,,s
+Steam Power Plant,BA30,Makeup water input,,s
+Steam Power Plant,BL30,m_total = m_condensate + m_makeup,,s
+Steam Power Plant,A31,m7,,s
+Steam Power Plant,B31,Gas byproduct,,s
+Steam Power Plant,C31,4945.05,,n
+Steam Power Plant,D31,Gas,,s
+Steam Power Plant,E31,150,,n
+Steam Power Plant,F31,1,,n
+Steam Power Plant,N31,4.0000000000000001E-3,,n
+Steam Power Plant,O31,Ws (MW),,s
+Steam Power Plant,AV31,60808,,n
+Steam Power Plant,AW31,t/y,,s
+Steam Power Plant,AZ31,DOF = 1 – 1 = 0 (solvable),,s
+Steam Power Plant,A32,m8,,s
+Steam Power Plant,B32,Wet solids,,s
+Steam Power Plant,C32,4145.75,,n
+Steam Power Plant,D32,Solid,,s
+Steam Power Plant,E32,100,,n
+Steam Power Plant,F32,1,,n
+Steam Power Plant,AV32,349,,n
+Steam Power Plant,AW32,T(°K),,s
+Steam Power Plant,A33,m9,,s
+Steam Power Plant,B33,Purge,,s
+Steam Power Plant,C33,414.58,,n
+Steam Power Plant,D33,Solid,,s
+Steam Power Plant,E33,100,,n
+Steam Power Plant,F33,1,,n
+Steam Power Plant,AV33,0.2,,n
+Steam Power Plant,AW33,P(bar),,s
+Steam Power Plant,AZ33,Overall System,,s
+Steam Power Plant,BA33,Q1 (power plant) = 16.42 MW,,s
+Steam Power Plant,BG33,Q2 (water purification energy),,s
+Steam Power Plant,BL33,1. Energy balance:,,s
+Steam Power Plant,A34,m10,,s
+Steam Power Plant,B34,Recycle,,s
+Steam Power Plant,C34,3731.18,,n
+Steam Power Plant,D34,Solid/liquid,,s
+Steam Power Plant,E34,100,,n
+Steam Power Plant,F34,1,,n
+Steam Power Plant,AK34,0.1,,n
+Steam Power Plant,AV34,367,,n
+Steam Power Plant,AW34,Ĥ (kJ/kg),,s
+Steam Power Plant,AZ34,Inputs:,,s
+Steam Power Plant,BA34,"Steam demand = 60,808 t/year",,s
+Steam Power Plant,BG34,Total flue gas flow,,s
+Steam Power Plant,BL34,Q_total = Q1 + Q2,,s
+Steam Power Plant,A35,Steam to reactor,,s
+Steam Power Plant,B35,Process steam,,s
+Steam Power Plant,C35,TBD,,s
+Steam Power Plant,D35,Sat. steam,,s
+Steam Power Plant,E35,~160,,s
+Steam Power Plant,F35,5–10,,s
+Steam Power Plant,AK35,8,,n
+Steam Power Plant,AV35,1,,n
+Steam Power Plant,AW35,(% wt) H20,,s
+Steam Power Plant,AZ35,Natural gas,,s
+Steam Power Plant,BA35,Electrical demand = 7.78 MW,,s
+Steam Power Plant,BG35,Total natural gas flow,,s
+Steam Power Plant,BL35,2. Flue gas relation:,,s
+Steam Power Plant,A36,Condensate return,,s
+Steam Power Plant,B36,After heat transfer,,s
+Steam Power Plant,C36,TBD,,s
+Steam Power Plant,D36,Sat. liquid,,s
+Steam Power Plant,E36,~100,,s
+Steam Power Plant,F36,5–10,,s
+Steam Power Plant,AZ36,Makeup water,,s
+Steam Power Plant,BL36,Q_total = n_flue Cp ΔT,,s
+Steam Power Plant,AZ37,Outputs:,,s
+Steam Power Plant,BL37,3. Stoichiometric relation:,,s
+Steam Power Plant,A38,Table values form project outline:,,s
+Steam Power Plant,AZ38,Electricity,,s
+Steam Power Plant,BL38,n_flue = 4.5 n_CH4,,s
+Steam Power Plant,A39,Electrical demand:,,s
+Steam Power Plant,AZ39,Steam to reactor,,s
+Steam Power Plant,A40,Parameter,,s
+Steam Power Plant,C40,Value,,s
+Steam Power Plant,D40,Units,,s
+Steam Power Plant,J40,Design Assumptions:,,s
+Steam Power Plant,Z40,Excel Solver Approach:,,s
+Steam Power Plant,AG40,Fixed knowns:,,s
+Steam Power Plant,AL40,Enthalpy values:,,s
+Steam Power Plant,AZ40,Flue gas,,s
+Steam Power Plant,A41,Onsite electricity consumption,,s
+Steam Power Plant,C41,200,,n
+Steam Power Plant,D41,MJ/1000 kg product,,s
+Steam Power Plant,J41,Category,,s
+Steam Power Plant,M41,Assumption,,s
+Steam Power Plant,Q41,Description,,s
+Steam Power Plant,Z41,Boundary:,,s
+Steam Power Plant,AB41,Equations:,,s
+Steam Power Plant,AD41,Excel formula:,,s
+Steam Power Plant,AG41,m_extract = 60808 t/y,,s
+Steam Power Plant,AL41,Stream,,s
+Steam Power Plant,AM41,Description,,s
+Steam Power Plant,AP41,Phase,,s
+Steam Power Plant,AR41,Pressure (approx),,s
+Steam Power Plant,AS41,Enthalpy (kJ/kg),,s
+Steam Power Plant,AZ41,Heat loss,,s
+Steam Power Plant,A42,Feed storage and preparation,,s
+Steam Power Plant,C42,708,,n
+Steam Power Plant,D42,MJ/1000 kg product,,s
+Steam Power Plant,J42,Thermodynamic,,s
+Steam Power Plant,M42,Steady-state operation,,s
+Steam Power Plant,Q42,No accumulation of mass or energy in any unit,,s
+Steam Power Plant,Z42,Boiler,,s
+Steam Power Plant,AB42,mass balance,,s
+Steam Power Plant,AD42,101252.01,V20-AA16,n
+Steam Power Plant,AG42,Q_extract = 4.5 MW,,s
+Steam Power Plant,AL42,h1,,s
+Steam Power Plant,AM42,Boiler outlet / turbine inlet,,s
+Steam Power Plant,AP42,Saturated steam,,s
+Steam Power Plant,AR42,~8 bar,,s
+Steam Power Plant,AS42,2750,,n
+Steam Power Plant,A43,Blending and dissolving,,s
+Steam Power Plant,C43,587,,n
+Steam Power Plant,D43,MJ/1000 kg product,,s
+Steam Power Plant,J43,Thermodynamic,,s
+Steam Power Plant,M43,Steam properties from tables,,s
+Steam Power Plant,Q43,Water/steam properties obtained from steam tables,,s
+Steam Power Plant,AB43,enegy balance,,s
+Steam Power Plant,AD43,1.0386278682950945E-2,((V23*V20)/(1000*31536000))-AA16-W2+(16.999/0.88),n
+Steam Power Plant,AG43,W_elec = 7.78 MW,,s
+Steam Power Plant,AL43,h2,,s
+Steam Power Plant,AM43,Turbine exhaust to condenser,,s
+Steam Power Plant,AP43,Wet steam / low P,,s
+Steam Power Plant,AR43,~0.1 bar,,s
+Steam Power Plant,AS43,2400,,n
+Steam Power Plant,AZ43,DOF = 3 – 2 = 1,,s
+Steam Power Plant,A44,Hydrothermal processing and filtering,,s
+Steam Power Plant,C44,653,,n
+Steam Power Plant,D44,MJ/1000 kg product,,s
+Steam Power Plant,J44,Thermodynamic,,s
+Steam Power Plant,M44,Negligible KE and PE changes,,s
+Steam Power Plant,Q44,Kinetic and potential energy effects are negligible,,s
+Steam Power Plant,Z44,Turbine,,s
+Steam Power Plant,AB44,mass balance,,s
+Steam Power Plant,AD44,0,,n
+Steam Power Plant,AG44,Q1 = 16.42 MW,,s
+Steam Power Plant,AL44,h3,,s
+Steam Power Plant,AM44,Condenser outlet,,s
+Steam Power Plant,AP44,Saturated liquid,,s
+Steam Power Plant,AR44,~0.1 bar,,s
+Steam Power Plant,AS44,420,,n
+Steam Power Plant,AZ44,System requires additional equation (Q2) → solved when purification system is included,,s
+Steam Power Plant,A45,Spray drying,,s
+Steam Power Plant,C45,660,,n
+Steam Power Plant,D45,MJ/1000 kg product,,s
+Steam Power Plant,AB45,enegy balance,,s
+Steam Power Plant,AD45,0,AA16-AF2-AN4-AE26-AH16,n
+Steam Power Plant,AG45,Q2 = 7.29 MW,,s
+Steam Power Plant,AL45,h4,,s
+Steam Power Plant,AM45,Pump outlet (to boiler),,s
+Steam Power Plant,AP45,Compressed liquid,,s
+Steam Power Plant,AR45,~8 bar,,s
+Steam Power Plant,AS45,~430,,s
+Steam Power Plant,AT45, ,,s
+Steam Power Plant,AZ45,Note that the differnet colours represent the different boundaries depicted in the flow diagram.,,s
+Steam Power Plant,A46,Crystallization and purification,,s
+Steam Power Plant,C46,7000,,n
+Steam Power Plant,D46,MJ/1000 kg product,,s
+Steam Power Plant,J46,Boiler/Combustion,,s
+Steam Power Plant,M46,External combustion heating,,s
+Steam Power Plant,Q46,"Boiler heated by flue gas, not explicitly modelled as mass stream",,s
+Steam Power Plant,Z46,Condenser,,s
+Steam Power Plant,AB46,mass balance,,s
+Steam Power Plant,AD46,0,AH17-AQ20,n
+Steam Power Plant,AG46,eta_boiler = 0.88,,s
+Steam Power Plant,AL46,h5,,s
+Steam Power Plant,AM46,Steam extraction to reactor,,s
+Steam Power Plant,AP46,Saturated steam,,s
+Steam Power Plant,AR46,5–10 bar,,s
+Steam Power Plant,AS46,2750,,n
+Steam Power Plant,A47,TOTAL specific energy,,s
+Steam Power Plant,C47,9808,,n
+Steam Power Plant,D47,MJ/1000 kg product,,s
+Steam Power Plant,J47,Boiler/Combustion,,s
+Steam Power Plant,M47,Heat input represented as Q_in,,s
+Steam Power Plant,Q47,Energy input modelled as heat term,,s
+Steam Power Plant,AB47,enegy balance,,s
+Steam Power Plant,AD47,-5.3886415526801699E-4,AH16-AV11-((AQ20*AQ23)/(1000*31536000)),n
+Steam Power Plant,AG47,eta_turbine = 0.85,,s
+Steam Power Plant,AZ47,Summary of DOF Analysis:,,s
+Steam Power Plant,A48,Flue gas values:,,s
+Steam Power Plant,J48,Boiler/Combustion,,s
+Steam Power Plant,M48,Uniform heat transfer,,s
+Steam Power Plant,Q48,Heat transfer assumed uniform across boiler,,s
+Steam Power Plant,Z48,Pump,,s
+Steam Power Plant,AB48,mass balance,,s
+Steam Power Plant,AD48,0,AL26-V20,n
+Steam Power Plant,AG48,Cp_mix = 0.031335 kJ/mol.K,,s
+Steam Power Plant,AZ48,Unit,,s
+Steam Power Plant,BA48,Unknowns,,s
+Steam Power Plant,BB48,Equations,,s
+Steam Power Plant,BC48,DOF,,s
+Steam Power Plant,BD48,Status,,s
+Steam Power Plant,A49,Mole flue gas / mole CH4,,s
+Steam Power Plant,C49,4.5,,n
+Steam Power Plant,J49,Boiler/Combustion,,s
+Steam Power Plant,M49,No heat loss from boiler,,s
+Steam Power Plant,Q49,Boiler assumed perfectly insulated,,s
+Steam Power Plant,AB49,enegy balance,,s
+Steam Power Plant,AD49,3.9678878107559613E-3,((AL26*AL29)/(1000*31536000))+N31-((V20*V23)/(1000*31536000)),n
+Steam Power Plant,AG49,DeltaT = 800 K,,s
+Steam Power Plant,AZ49,Boiler,,s
+Steam Power Plant,BA49,2,,n
+Steam Power Plant,BB49,2,,n
+Steam Power Plant,BC49,0,,n
+Steam Power Plant,BD49,Solvable,,s
+Steam Power Plant,A50,Molar mass CH4,,s
+Steam Power Plant,C50,16,,n
+Steam Power Plant,D50,g/mol,,s
+Steam Power Plant,Z50,Mixer,,s
+Steam Power Plant,AB50,mass balance,,s
+Steam Power Plant,AD50,0,,n
+Steam Power Plant,AG50,h_steam = 2750 kJ/kg,,s
+Steam Power Plant,AZ50,Turbine,,s
+Steam Power Plant,BA50,2,,n
+Steam Power Plant,BB50,2,,n
+Steam Power Plant,BC50,0,,n
+Steam Power Plant,BD50,Solvable,,s
+Steam Power Plant,A51,CO2 composition,,s
+Steam Power Plant,C51,14,,n
+Steam Power Plant,D51,mol%,,s
+Steam Power Plant,J51,Turbine,,s
+Steam Power Plant,M51,Steady-flow operation,,s
+Steam Power Plant,Q51,Turbine operates under steady flow conditions,,s
+Steam Power Plant,AB51,enegy balance,,s
+Steam Power Plant,AD51,-1.0219507864028412E-4,(AQ20*AQ23+AV31*AV34-AL26*AL29)/31536000000,n
+Steam Power Plant,AG51,h_turb_out = 2400 kJ/kg,,s
+Steam Power Plant,AZ51,Condenser,,s
+Steam Power Plant,BA51,2,,n
+Steam Power Plant,BB51,2,,n
+Steam Power Plant,BC51,0,,n
+Steam Power Plant,BD51,Solvable,,s
+Steam Power Plant,A52,H2O composition,,s
+Steam Power Plant,C52,25,,n
+Steam Power Plant,D52,mol%,,s
+Steam Power Plant,J52,Turbine,,s
+Steam Power Plant,M52,Adiabatic expansion,,s
+Steam Power Plant,Q52,No heat loss except mechanical inefficiencies,,s
+Steam Power Plant,Z52,Overall System,,s
+Steam Power Plant,AB52,mass balance,,s
+Steam Power Plant,AD52,-0.34999999999854481,AV31-AF3,n
+Steam Power Plant,AG52,h_cond = 420 kJ/kg,,s
+Steam Power Plant,AZ52,Pump,,s
+Steam Power Plant,BA52,1,,n
+Steam Power Plant,BB52,1,,n
+Steam Power Plant,BC52,0,,n
+Steam Power Plant,BD52,Solvable,,s
+Steam Power Plant,A53,N2 composition,,s
+Steam Power Plant,C53,61,,n
+Steam Power Plant,D53,mol%,,s
+Steam Power Plant,J53,Turbine,,s
+Steam Power Plant,M53,Steam extraction at 5–10 bar,,s
+Steam Power Plant,Q53,Steam extracted for reactor use,,s
+Steam Power Plant,AB53,enegy balance,,s
+Steam Power Plant,AD53,1.3667652714342893E-2,19.317+N31+((AV31*AV34)/(1000*31536000))-AF2-W2-AN4-AV11-AE26,n
+Steam Power Plant,AG53,h_pump_out ≈ 430 kJ/kg,,s
+Steam Power Plant,AZ53,Mixer,,s
+Steam Power Plant,BA53,2,,n
+Steam Power Plant,BB53,2,,n
+Steam Power Plant,BC53,0,,n
+Steam Power Plant,BD53,Solvable,,s
+Steam Power Plant,A54,Heat capacity equation,,s
+Steam Power Plant,C54,dH = Cp_mix * dT,,s
+Steam Power Plant,D54,Using Cp from Table B.2,,s
+Steam Power Plant,J54,Turbine,,s
+Steam Power Plant,M54,Remaining steam expands,,s
+Steam Power Plant,Q54,Further expansion to condenser conditions,,s
+Steam Power Plant,Z54,Note that ((Tonnes/y * H(KJ/kg)/(1000*31536)) = Q (MW),,s
+Steam Power Plant,AG54,h_makeup = 367 kJ/kg,,s
+Steam Power Plant,AZ54,Overall System,,s
+Steam Power Plant,BA54,4,,n
+Steam Power Plant,BB54,3,,n
+Steam Power Plant,BC54,1,,n
+Steam Power Plant,BD54,Requires Q2,,s
+Steam Power Plant,Z55,Heavily used in the solver equations,,s
+Steam Power Plant,A56,Energy requirement calculation:,,s
+Steam Power Plant,J56,Condenser,,s
+Steam Power Plant,M56,Constant pressure operation,,s
+Steam Power Plant,Q56,Condenser operates at fixed pressure,,s
+Steam Power Plant,A57,The following are calculations completed using the tables above  & values in project 1,,s
+Steam Power Plant,J57,Condenser,,s
+Steam Power Plant,M57,Complete condensation,,s
+Steam Power Plant,Q57,All steam converted to saturated liquid,,s
+Steam Power Plant,A58,Step,,s
+Steam Power Plant,B58,Description,,s
+Steam Power Plant,C58,Value,,s
+Steam Power Plant,D58,Units,,s
+Steam Power Plant,E58,Excel Formula,,s
+Steam Power Plant,J58,Condenser,,s
+Steam Power Plant,M58,External cooling system,,s
+Steam Power Plant,Q58,Heat removed by external system not modelled,,s
+Steam Power Plant,Z58,Known Variables:,,s
+Steam Power Plant,AK58,Unknown variables:,,s
+Steam Power Plant,AZ58,Excel Solver Approach:,,s
+Steam Power Plant,A59,1,,n
+Steam Power Plant,B59,Production rate,,s
+Steam Power Plant,C59,25000,,n
+Steam Power Plant,D59,t/year,,s
+Steam Power Plant,Z59,Variable,,s
+Steam Power Plant,AA59,Description,,s
+Steam Power Plant,AE59,Value,,s
+Steam Power Plant,AF59,Units,,s
+Steam Power Plant,AG59,Source,,s
+Steam Power Plant,AK59,Variable,,s
+Steam Power Plant,AL59,Description,,s
+Steam Power Plant,AS59,Units,,s
+Steam Power Plant,AZ59,Master governing equations:,,s
+Steam Power Plant,A60,2,,n
+Steam Power Plant,B60,Convert to kg/year,,s
+Steam Power Plant,C60,25000000,,n
+Steam Power Plant,D60,kg/year,,s
+Steam Power Plant,E60,25000000,25000*1000,n
+Steam Power Plant,J60,Pump,,s
+Steam Power Plant,M60,Incompressible liquid,,s
+Steam Power Plant,Q60,Water treated as incompressible fluid,,s
+Steam Power Plant,Z60,Q_elec,,s
+Steam Power Plant,AA60,Electrical power required by plant,,s
+Steam Power Plant,AE60,7.78,,n
+Steam Power Plant,AF60,MW,,s
+Steam Power Plant,AG60,Project brief / power demand calculation,,s
+Steam Power Plant,AK60,Q3,,s
+Steam Power Plant,AL60,Residual flue gas energy discharged to environment,,s
+Steam Power Plant,AS60,MW,,s
+Steam Power Plant,AZ60,Equation #,,s
+Steam Power Plant,BA60,Description,,s
+Steam Power Plant,BD60,Expression,,s
+Steam Power Plant,BH60,Units,,s
+Steam Power Plant,BI60,Excel Formula,,s
+Steam Power Plant,A61,3,,n
+Steam Power Plant,B61,Specific energy demand,,s
+Steam Power Plant,C61,9808,,n
+Steam Power Plant,D61,MJ/1000 kg,,s
+Steam Power Plant,J61,Pump,,s
+Steam Power Plant,M61,Adiabatic operation,,s
+Steam Power Plant,Q61,No heat transfer in pump,,s
+Steam Power Plant,Z61,m_extract,,s
+Steam Power Plant,AA61,Process steam extracted to reactor,,s
+Steam Power Plant,AE61,60808.35,,n
+Steam Power Plant,AF61,t/y,,s
+Steam Power Plant,AG61,Project I final process basis,,s
+Steam Power Plant,AK61,Q_total,,s
+Steam Power Plant,AL61,Total flue gas energy available before recovery,,s
+Steam Power Plant,AS61,MW,,s
+Steam Power Plant,AZ61,1,,n
+Steam Power Plant,BA61,Total energy balance,,s
+Steam Power Plant,BD61,Q_total = Q1 + Q2,,s
+Steam Power Plant,BH61,MW,,s
+Steam Power Plant,BI61,0,Q1 + Q2,n
+Steam Power Plant,A62,4,,n
+Steam Power Plant,B62,Convert basis factor,,s
+Steam Power Plant,C62,25000,,n
+Steam Power Plant,D62,(1000 kg units/year),,s
+Steam Power Plant,E62,25000,25000000/1000,n
+Steam Power Plant,J62,Pump,,s
+Steam Power Plant,M62,Work included,,s
+Steam Power Plant,Q62,Pump work included in energy balance,,s
+Steam Power Plant,Z62,Q_extract,,s
+Steam Power Plant,AA62,Process steam duty to reactor,,s
+Steam Power Plant,AE62,4.5,,n
+Steam Power Plant,AF62,MW,,s
+Steam Power Plant,AG62,Steam duty calculation,,s
+Steam Power Plant,AK62,Q_flue_in,,s
+Steam Power Plant,AL62,Flue gas energy entering the boiler-side recovery section,,s
+Steam Power Plant,AS62,MW,,s
+Steam Power Plant,A63,5,,n
+Steam Power Plant,B63,Total energy required,,s
+Steam Power Plant,C63,245200000,,n
+Steam Power Plant,D63,MJ/year,,s
+Steam Power Plant,E63,245200000,9808*25000,n
+Steam Power Plant,Z63,eta_turbine,,s
+Steam Power Plant,AA63,Steam turbine efficiency,,s
+Steam Power Plant,AE63,0.85,,n
+Steam Power Plant,AF63,'-,,s
+Steam Power Plant,AG63,Assumed from literature,,s
+Steam Power Plant,AK63,n_flue,,s
+Steam Power Plant,AL63,Total flue gas molar flowrate,,s
+Steam Power Plant,AS63,kmol/s,,s
+Steam Power Plant,AZ63,2,,n
+Steam Power Plant,BA63,Boiler energy conversion,,s
+Steam Power Plant,BD63,Q_total = n_flue * Cp_mix * DeltaT,,s
+Steam Power Plant,BH63,kJ/s,,s
+Steam Power Plant,BI63,#NAME?, BI61n_flue * Cp_mix * DeltaT,e
+Steam Power Plant,A64,6,,n
+Steam Power Plant,B64,Seconds per year,,s
+Steam Power Plant,C64,31536000,,n
+Steam Power Plant,D64,s/year,,s
+Steam Power Plant,J64,Feedwater System,,s
+Steam Power Plant,M64,Perfect mixing,,s
+Steam Power Plant,Q64,Condensate and makeup water fully mixed,,s
+Steam Power Plant,Z64,eta_boiler,,s
+Steam Power Plant,AA64,Boiler efficiency,,s
+Steam Power Plant,AE64,0.88,,n
+Steam Power Plant,AF64,'-,,s
+Steam Power Plant,AG64,Assumed from literature,,s
+Steam Power Plant,AK64,n_CH4,,s
+Steam Power Plant,AL64,Natural gas molar flowrate,,s
+Steam Power Plant,AS64,kmol/s,,s
+Steam Power Plant,A65,7,,n
+Steam Power Plant,B65,Convert MJ/year to MW,,s
+Steam Power Plant,C65,7.78,,n
+Steam Power Plant,D65,MW,,s
+Steam Power Plant,E65,7.775240994419077,245200000/31536000,n
+Steam Power Plant,J65,Feedwater System,,s
+Steam Power Plant,M65,No heat loss,,s
+Steam Power Plant,Q65,Mixer assumed insulated,,s
+Steam Power Plant,Z65,eta_pump,,s
+Steam Power Plant,AA65,Pump efficiency,,s
+Steam Power Plant,AE65,0.75,,n
+Steam Power Plant,AF65,'-,,s
+Steam Power Plant,AG65,Assumed from literature,,s
+Steam Power Plant,AK65,m_CH4,,s
+Steam Power Plant,AL65,Natural gas mass flowrate,,s
+Steam Power Plant,AS65,kg/s,,s
+Steam Power Plant,AZ65,3,,n
+Steam Power Plant,BA65,Stoichiometric relation,,s
+Steam Power Plant,BD65,n_flue = 4.5 * n_CH4,,s
+Steam Power Plant,BH65,kmol/s,,s
+Steam Power Plant,BI65,#NAME?,4.5 * n_CH4,e
+Steam Power Plant,J66,Feedwater System,,s
+Steam Power Plant,M66,Uniform properties,,s
+Steam Power Plant,Q66,Outlet stream uniform in composition and temperature,,s
+Steam Power Plant,Z66,Q1,,s
+Steam Power Plant,AA66,Heat duty supplied to steam power plant,,s
+Steam Power Plant,AE66,19.317,,n
+Steam Power Plant,AF66,MW,,s
+Steam Power Plant,AG66,Final integrated power plant calculation,,s
+Steam Power Plant,AK66,T_fg_in,,s
+Steam Power Plant,AL66,Flue gas temperature before heat supply to the power plant,,s
+Steam Power Plant,AS66,K,,s
+Steam Power Plant,A67,Steam energy requirement calcualtion:,,s
+Steam Power Plant,Z67,Q2,,s
+Steam Power Plant,AA67,Heat duty supplied to water purification system,,s
+Steam Power Plant,AE67,7.29,,n
+Steam Power Plant,AF67,MW,,s
+Steam Power Plant,AG67,Water purification model,,s
+Steam Power Plant,AK67,T_after_HX1,,s
+Steam Power Plant,AL67,Flue gas temperature after supplying heat to the power plant and before water purification,,s
+Steam Power Plant,AS67,K,,s
+Steam Power Plant,AZ67,4,,n
+Steam Power Plant,BA67,Unit conversion,,s
+Steam Power Plant,BD67,Q_total (kJ/s) = Q_total (MW) * 1000,,s
+Steam Power Plant,BH67,kJ/s,,s
+Steam Power Plant,BI67,#NAME?,Q_total * 1000,e
+Steam Power Plant,A68,Q=m (rate) x (hsteam​−hcondensate​),,s
+Steam Power Plant,J68,Makeup Water,,s
+Steam Power Plant,M68,Pure water input,,s
+Steam Power Plant,Q68,Makeup water assumed contaminant-free,,s
+Steam Power Plant,Z68,y_CO2,,s
+Steam Power Plant,AA68,Flue gas CO2 mole fraction,,s
+Steam Power Plant,AE68,0.14000000000000001,,n
+Steam Power Plant,AF68,'-,,s
+Steam Power Plant,AG68,Project brief,,s
+Steam Power Plant,AK68,m_turb_in,,s
+Steam Power Plant,AL68,Total steam flow entering turbine,,s
+Steam Power Plant,AS68,t/y,,s
+Steam Power Plant,A69,Steam is used to heat the reactor contents and aid in hydrothermal digestion outlined in project 1,,s
+Steam Power Plant,J69,Makeup Water,,s
+Steam Power Plant,M69,Compensates losses,,s
+Steam Power Plant,Q69,Replaces extracted steam and system losses,,s
+Steam Power Plant,Z69,y_H2O,,s
+Steam Power Plant,AA69,Flue gas H2O mole fraction,,s
+Steam Power Plant,AE69,0.25,,n
+Steam Power Plant,AF69,'-,,s
+Steam Power Plant,AG69,Project brief,,s
+Steam Power Plant,AK69,m_condensate,,s
+Steam Power Plant,AL69,Condensed liquid water leaving condenser,,s
+Steam Power Plant,AS69,t/y,,s
+Steam Power Plant,AZ69,Supporting values:,,s
+Steam Power Plant,A70,Step,,s
+Steam Power Plant,B70,Description,,s
+Steam Power Plant,C70,Value,,s
+Steam Power Plant,D70,Units,,s
+Steam Power Plant,E70,Excel Formula,,s
+Steam Power Plant,Z70,y_N2,,s
+Steam Power Plant,AA70,Flue gas N2 mole fraction,,s
+Steam Power Plant,AE70,0.61,,n
+Steam Power Plant,AF70,'-,,s
+Steam Power Plant,AG70,Project brief,,s
+Steam Power Plant,AK70,m_mix,,s
+Steam Power Plant,AL70,Total mixed feedwater stream leaving mixer,,s
+Steam Power Plant,AS70,t/y,,s
+Steam Power Plant,AZ70,Parameter,,s
+Steam Power Plant,BA70,Value,,s
+Steam Power Plant,BB70,Units,,s
+Steam Power Plant,BC70,Excel Formula,,s
+Steam Power Plant,A71,1,,n
+Steam Power Plant,B71,Water to reactor,,s
+Steam Power Plant,C71,60808.35,,n
+Steam Power Plant,D71,t/year,,s
+Steam Power Plant,J71,Process Integration,,s
+Steam Power Plant,M71,Steam supplies reactor,,s
+Steam Power Plant,Q71,Extracted steam meets reactor energy demand,,s
+Steam Power Plant,Z71,Cp_CO2,,s
+Steam Power Plant,AA71,Heat capacity of CO2 at representative temperature,,s
+Steam Power Plant,AE71,41.47,,n
+Steam Power Plant,AF71,kJ/kmol.K,,s
+Steam Power Plant,AG71,Table B.2 calculation,,s
+Steam Power Plant,AK71,Q_loss_boiler,,s
+Steam Power Plant,AL71,Boiler heat loss,,s
+Steam Power Plant,AS71,MW,,s
+Steam Power Plant,AZ71,CO2 fraction,,s
+Steam Power Plant,BA71,0.14000000000000001,,n
+Steam Power Plant,BB71,'-,,s
+Steam Power Plant,A72,2,,n
+Steam Power Plant,B72,"Thus, Steam required",,s
+Steam Power Plant,C72,60808.35,,n
+Steam Power Plant,D72,t/year,,s
+Steam Power Plant,J72,Process Integration,,s
+Steam Power Plant,M72,Condensate simplified,,s
+Steam Power Plant,Q72,Condensate assumed removed or recycled,,s
+Steam Power Plant,Z72,Cp_H2O,,s
+Steam Power Plant,AA72,Heat capacity of H2O at representative temperature,,s
+Steam Power Plant,AE72,32.659999999999997,,n
+Steam Power Plant,AF72,kJ/kmol.K,,s
+Steam Power Plant,AG72,Table B.2 calculation,,s
+Steam Power Plant,AK72,Q_removed,,s
+Steam Power Plant,AL72,Heat rejected from condenser to external cooling system,,s
+Steam Power Plant,AS72,MW,,s
+Steam Power Plant,AZ72,H2O fraction,,s
+Steam Power Plant,BA72,0.25,,n
+Steam Power Plant,BB72,'-,,s
+Steam Power Plant,A73,3,,n
+Steam Power Plant,B73,kg/year,,s
+Steam Power Plant,C73,60808350,,n
+Steam Power Plant,D73,kg/year,,s
+Steam Power Plant,E73,60808350,60808.35*1000,n
+Steam Power Plant,Z73,Cp_N2,,s
+Steam Power Plant,AA73,Heat capacity of N2 at representative temperature,,s
+Steam Power Plant,AE73,28.07,,n
+Steam Power Plant,AF73,kJ/kmol.K,,s
+Steam Power Plant,AG73,Table B.2 calculation,,s
+Steam Power Plant,AK73,W_pump_calc,,s
+Steam Power Plant,AL73,Pump work calculated from enthalpy rise or pressure increase,,s
+Steam Power Plant,AS73,MW,,s
+Steam Power Plant,AZ73,N2 fraction,,s
+Steam Power Plant,BA73,0.61,,n
+Steam Power Plant,BB73,'-,,s
+Steam Power Plant,A74,4,,n
+Steam Power Plant,B74,kg/s,,s
+Steam Power Plant,C74,1.93,,n
+Steam Power Plant,D74,kg/s,,s
+Steam Power Plant,E74,1.9282201293759513,60808350/31536000,n
+Steam Power Plant,J74,General,,s
+Steam Power Plant,M74,No pressure drops,,s
+Steam Power Plant,Q74,Neglected in pipes and equipment,,s
+Steam Power Plant,Z74,Cp_mix,,s
+Steam Power Plant,AA74,Mixture heat capacity of flue gas,,s
+Steam Power Plant,AE74,31.37,,n
+Steam Power Plant,AF74,kJ/kmol.K,,s
+Steam Power Plant,AG74,Calculated from component Cp values,,s
+Steam Power Plant,AK74,h_mix,,s
+Steam Power Plant,AL74,Mixed feedwater enthalpy leaving mixer,,s
+Steam Power Plant,AS74,kJ/kg,,s
+Steam Power Plant,A75,5,,n
+Steam Power Plant,B75,h steam (5-10bar),,s
+Steam Power Plant,C75,2750,,n
+Steam Power Plant,D75,kj/kg,,s
+Steam Power Plant,E75,2750,,n
+Steam Power Plant,J75,General,,s
+Steam Power Plant,M75,No pipeline heat loss,,s
+Steam Power Plant,Q75,All pipes assumed insulated,,s
+Steam Power Plant,Z75,MW_CH4,,s
+Steam Power Plant,AA75,Molecular weight of methane,,s
+Steam Power Plant,AE75,16,,n
+Steam Power Plant,AF75,kg/kmol,,s
+Steam Power Plant,AG75,Project brief,,s
+Steam Power Plant,AZ75,Cp_CO2,,s
+Steam Power Plant,BA75,41.47,,n
+Steam Power Plant,BB75,kJ/kmol.K,,s
+Steam Power Plant,A76,6,,n
+Steam Power Plant,B76,h condensate,,s
+Steam Power Plant,C76,420,,n
+Steam Power Plant,D76,kj/kg,,s
+Steam Power Plant,E76,420,,n
+Steam Power Plant,J76,General,,s
+Steam Power Plant,M76,Ideal operation,,s
+Steam Power Plant,Q76,Equipment assumed near-ideal performance,,s
+Steam Power Plant,Z76,Flue_ratio,,s
+Steam Power Plant,AA76,Mole flue gas / mole CH4,,s
+Steam Power Plant,AE76,4.5,,n
+Steam Power Plant,AF76,'-,,s
+Steam Power Plant,AG76,Project brief,,s
+Steam Power Plant,AZ76,Cp_H2O,,s
+Steam Power Plant,BA76,32.659999999999997,,n
+Steam Power Plant,BB76,kJ/kmol.K,,s
+Steam Power Plant,A77,7,,n
+Steam Power Plant,B77,"Thus, Energy in steam",,s
+Steam Power Plant,C77,4493,,n
+Steam Power Plant,D77,kW,,s
+Steam Power Plant,E77,4492.7529014459669,E74*(E75-E76),n
+Steam Power Plant,Z77,T_stack,,s
+Steam Power Plant,AA77,Final flue gas discharge temperature,,s
+Steam Power Plant,AE77,473,,n
+Steam Power Plant,AF77,K,,s
+Steam Power Plant,AG77,Assumed design condition (200°C),,s
+Steam Power Plant,AZ77,Cp_N2,,s
+Steam Power Plant,BA77,28.07,,n
+Steam Power Plant,BB77,kJ/kmol.K,,s
+Steam Power Plant,A78,8,,n
+Steam Power Plant,B78,Process steam demand (MW),,s
+Steam Power Plant,C78,4.5,,n
+Steam Power Plant,D78,MW,,s
+Steam Power Plant,E78,4.4927529014459671,E77/1000,n
+Steam Power Plant,J78,Additional (IMPORTANT),,s
+Steam Power Plant,M78,Flue gas supplies power plant only,,s
+Steam Power Plant,Q78,Current calculations exclude water purification demand (Q2),,s
+Steam Power Plant,Z78,P_extract,,s
+Steam Power Plant,AA78,Steam extraction pressure,,s
+Steam Power Plant,AE78,5 to 10,,s
+Steam Power Plant,AF78,bar,,s
+Steam Power Plant,AG78,Project brief / design basis,,s
+Steam Power Plant,A79,9,,n
+Steam Power Plant,B79,Tot. energy required,,s
+Steam Power Plant,C79,12.280000000000001,7.78+4.5,n
+Steam Power Plant,E79,Electrical power (7.78MW) + steam energy (4.5MW),,s
+Steam Power Plant,J79,Additional (IMPORTANT),,s
+Steam Power Plant,M79,ΔT = 800 K assumed,,s
+Steam Power Plant,Q79,Representative flue gas temperature drop used,,s
+Steam Power Plant,Z79,h1,,s
+Steam Power Plant,AA79,Boiler outlet / turbine inlet enthalpy,,s
+Steam Power Plant,AE79,2750,,n
+Steam Power Plant,AF79,kJ/kg,,s
+Steam Power Plant,AG79,Steam table / selected operating condition,,s
+Steam Power Plant,AZ79,Cp_mix,,s
+Steam Power Plant,BA79,31.1,,n
+Steam Power Plant,BB79,kJ/kmol.K,,s
+Steam Power Plant,BC79,31.093499999999999,0.14*41.47 + 0.25*32.66 + 0.61*28.07,n
+Steam Power Plant,J80,Additional (IMPORTANT),,s
+Steam Power Plant,M80,Cp from Table B.2,,s
+Steam Power Plant,Q80,Heat capacities calculated using provided correlations,,s
+Steam Power Plant,Z80,h2,,s
+Steam Power Plant,AA80,Turbine exhaust enthalpy to condenser,,s
+Steam Power Plant,AE80,2400,,n
+Steam Power Plant,AF80,kJ/kg,,s
+Steam Power Plant,AG80,Steam table / assumed wet steam state,,s
+Steam Power Plant,A81,True energy requirment after efificency considerations:,,s
+Steam Power Plant,Z81,h3,,s
+Steam Power Plant,AA81,Condenser outlet enthalpy,,s
+Steam Power Plant,AE81,420,,n
+Steam Power Plant,AF81,kJ/kg,,s
+Steam Power Plant,AG81,Steam table / saturated liquid,,s
+Steam Power Plant,AZ81,DeltaT,,s
+Steam Power Plant,BA81,800,,n
+Steam Power Plant,BB81,K,,s
+Steam Power Plant,B82,Component,,s
+Steam Power Plant,C82,Efficiency Range (%),,s
+Steam Power Plant,D82,Assumed Value(%),,s
+Steam Power Plant,Z82,h4,,s
+Steam Power Plant,AA82,Pump outlet enthalpy,,s
+Steam Power Plant,AE82,430,,n
+Steam Power Plant,AF82,kJ/kg,,s
+Steam Power Plant,AG82,Estimated from pump work / compressed liquid,,s
+Steam Power Plant,B83,Steam Turbine,,s
+Steam Power Plant,C83,75-90,,s
+Steam Power Plant,D83,0.85,,n
+Steam Power Plant,Z83,h5,,s
+Steam Power Plant,AA83,Process steam extraction enthalpy,,s
+Steam Power Plant,AE83,2750,,n
+Steam Power Plant,AF83,kJ/kg,,s
+Steam Power Plant,AG83,Steam table / extraction condition,,s
+Steam Power Plant,AZ83,Known values:,,s
+Steam Power Plant,B84,Boiler,,s
+Steam Power Plant,C84,85-90,,s
+Steam Power Plant,D84,0.88,,n
+Steam Power Plant,Z84,h_makeup,,s
+Steam Power Plant,AA84,Makeup water enthalpy,,s
+Steam Power Plant,AE84,367,,n
+Steam Power Plant,AF84,kJ/kg,,s
+Steam Power Plant,AG84,Water purification model,,s
+Steam Power Plant,AZ84,Parameter,,s
+Steam Power Plant,BA84,Value,,s
+Steam Power Plant,BB84,Units,,s
+Steam Power Plant,B85,Pump,,s
+Steam Power Plant,C85,70-85,,s
+Steam Power Plant,D85,0.75,,n
+Steam Power Plant,Z85,T_makeup,,s
+Steam Power Plant,AA85,Makeup water temperature,,s
+Steam Power Plant,AE85,349,,n
+Steam Power Plant,AF85,K,,s
+Steam Power Plant,AG85,Water purification model,,s
+Steam Power Plant,AZ85,Q1 (power plant),,s
+Steam Power Plant,BA85,16.420000000000002,,n
+Steam Power Plant,BB85,MW,,s
+Steam Power Plant,Z86,P_makeup,,s
+Steam Power Plant,AA86,Makeup water pressure,,s
+Steam Power Plant,AE86,0.2,,n
+Steam Power Plant,AF86,bar,,s
+Steam Power Plant,AG86,Water purification model,,s
+Steam Power Plant,AZ86,Q2 (purification),,s
+Steam Power Plant,BA86,Unknown,,s
+Steam Power Plant,BB86,MW,,s
+Steam Power Plant,A87,Step,,s
+Steam Power Plant,B87,Description,,s
+Steam Power Plant,C87,Value,,s
+Steam Power Plant,D87,Units,,s
+Steam Power Plant,E87,Excel Formula,,s
+Steam Power Plant,Z87,Q_loss_turb,,s
+Steam Power Plant,AA87,Turbine mechanical / efficiency loss,,s
+Steam Power Plant,AE87,2.17,,n
+Steam Power Plant,AF87,MW,,s
+Steam Power Plant,AG87,Final turbine energy split calculation,,s
+Steam Power Plant,AZ87,Steam demand,,s
+Steam Power Plant,BA87,60808,,n
+Steam Power Plant,BB87,t/year,,s
+Steam Power Plant,A88,1,,n
+Steam Power Plant,B88,Useful energy required (process),,s
+Steam Power Plant,C88,12.28,,n
+Steam Power Plant,D88,MW,,s
+Steam Power Plant,Z88,Q_cond,,s
+Steam Power Plant,AA88,Condenser heat removal duty,,s
+Steam Power Plant,AE88,2.54,,n
+Steam Power Plant,AF88,MW,,s
+Steam Power Plant,AG88,Final condenser calculation,,s
+Steam Power Plant,AZ88,Electrical output,,s
+Steam Power Plant,BA88,7.78,,n
+Steam Power Plant,BB88,MW,,s
+Steam Power Plant,A89,2,,n
+Steam Power Plant,B89,Turbine efficiency,,s
+Steam Power Plant,C89,0.85,,n
+Steam Power Plant,D89,%,,s
+Steam Power Plant,Z89,m_cond,,s
+Steam Power Plant,AA89,Steam flow to condenser branch,,s
+Steam Power Plant,AE89,40431,,n
+Steam Power Plant,AF89,t/y,,s
+Steam Power Plant,AG89,Calculated from condenser duty,,s
+Steam Power Plant,AZ89,Boiler efficiency,,s
+Steam Power Plant,BA89,0.88,,n
+Steam Power Plant,BB89,'-,,s
+Steam Power Plant,A90,3,,n
+Steam Power Plant,B90,Boiler efficiency,,s
+Steam Power Plant,C90,0.88,,n
+Steam Power Plant,D90,%,,s
+Steam Power Plant,Z90,m_total,,s
+Steam Power Plant,AA90,Total steam flow through turbine,,s
+Steam Power Plant,AE90,101239,,n
+Steam Power Plant,AF90,t/y,,s
+Steam Power Plant,AG90,m_extract + m_cond,,s
+Steam Power Plant,AZ90,Turbine efficiency,,s
+Steam Power Plant,BA90,0.85,,n
+Steam Power Plant,BB90,'-,,s
+Steam Power Plant,A91,4,,n
+Steam Power Plant,B91,Turbine input required,,s
+Steam Power Plant,C91,14.45,,n
+Steam Power Plant,D91,MW,,s
+Steam Power Plant,E91,14.447058823529412,12.28/0.85,n
+Steam Power Plant,Z91,W_pump,,s
+Steam Power Plant,AA91,Pump work input,,s
+Steam Power Plant,AE91,3.3999999999999998E-3,,n
+Steam Power Plant,AF91,MW,,s
+Steam Power Plant,AG91,Calculated from pump pressure rise,,s
+Steam Power Plant,A92,5,,n
+Steam Power Plant,B92,Total heat required at boiler,,s
+Steam Power Plant,C92,16.420000000000002,,n
+Steam Power Plant,D92,MW,,s
+Steam Power Plant,E92,16.420454545454543,14.45/0.88,n
+Steam Power Plant,A93,6,,n
+Steam Power Plant,B93,Convert to kJ/s,,s
+Steam Power Plant,C93,16420,,n
+Steam Power Plant,D93,kJ/s,,s
+Steam Power Plant,E93,16420,16.42*1000,n
+Steam Power Plant,A94,7,,n
+Steam Power Plant,B94,let the value be higher to ensure adequate operation,,s
+Steam Power Plant,E94,16999,,n
+Steam Power Plant,F94,kJ/s,,s
+Steam Power Plant,A95,Flue gas calculations:,,s
+Steam Power Plant,A96,The  following only apply to the flu agas requirements specific to the powerplant.,,s
+Steam Power Plant,A97,Step,,s
+Steam Power Plant,B97,Description,,s
+Steam Power Plant,C97,Value,,s
+Steam Power Plant,D97,Units,,s
+Steam Power Plant,E97,Excel Formula,,s
+Steam Power Plant,A98,1,,n
+Steam Power Plant,B98,Boiler heat required,,s
+Steam Power Plant,C98,16.420000000000002,,n
+Steam Power Plant,D98,MW,,s
+Steam Power Plant,A99,2,,n
+Steam Power Plant,B99,Convert to kJ/s,,s
+Steam Power Plant,C99,16420,,n
+Steam Power Plant,D99,kJ/s,,s
+Steam Power Plant,E99,16420,16.42*1000,n
+Steam Power Plant,A100,3,,n
+Steam Power Plant,B100,CO2 fraction,,s
+Steam Power Plant,C100,0.14000000000000001,,n
+Steam Power Plant,D100,%,,s
+Steam Power Plant,A101,4,,n
+Steam Power Plant,B101,H2O fraction,,s
+Steam Power Plant,C101,0.25,,n
+Steam Power Plant,D101,%,,s
+Steam Power Plant,A102,5,,n
+Steam Power Plant,B102,N2 fraction,,s
+Steam Power Plant,C102,0.61,,n
+Steam Power Plant,D102,%,,s
+Steam Power Plant,B104,Raw values from table B.2 [x],,s
+Steam Power Plant,B105,Component,,s
+Steam Power Plant,C105,a,,s
+Steam Power Plant,D105,b,,s
+Steam Power Plant,E105,c,,s
+Steam Power Plant,F105,d,,s
+Steam Power Plant,G105,Units,,s
+Steam Power Plant,B106,CO2,,s
+Steam Power Plant,C106,36.11,,n
+Steam Power Plant,D106,4.2329999999999998E-3,,n
+Steam Power Plant,E106,-2.8870000000000001E-6,,n
+Steam Power Plant,F106,7.4639999999999999E-9,,n
+Steam Power Plant,G106,kJ/kmol.K,,s
+Steam Power Plant,B107,N2,,s
+Steam Power Plant,C107,29,,n
+Steam Power Plant,D107,2.1990000000000001E-4,,n
+Steam Power Plant,E107,5.7230000000000001E-7,,n
+Steam Power Plant,F107,-2.8710000000000001E-9,,n
+Steam Power Plant,G107,kJ/kmol.K,,s
+Steam Power Plant,B108,H2O,,s
+Steam Power Plant,C108,33.46,,n
+Steam Power Plant,D108,6.8800000000000003E-4,,n
+Steam Power Plant,E108,7.6039999999999995E-7,,n
+Steam Power Plant,F108,-3.5929999999999999E-9,,n
+Steam Power Plant,G108,kJ/kmol.K,,s
+Steam Power Plant,A109,"Cp calculation: (Cp​(T)=a+bT+cT2+dT3), T = 800K",,s
+Steam Power Plant,A110,Step,,s
+Steam Power Plant,B110,Description,,s
+Steam Power Plant,C110,Value,,s
+Steam Power Plant,D110,Units,,s
+Steam Power Plant,E110,Excel Formula,,s
+Steam Power Plant,A111,1,,n
+Steam Power Plant,B111,Temperature = T,,s
+Steam Power Plant,C111,800,,n
+Steam Power Plant,D111,K,,s
+Steam Power Plant,A112,2,,n
+Steam Power Plant,B112,CO2  Cp,,s
+Steam Power Plant,C112,41.47,,n
+Steam Power Plant,D112,kj/kmol.K,,s
+Steam Power Plant,E112,41.470288000000004,C106+D106*$C$111+E106*$C$111^2+F106*$C$111^3,n
+Steam Power Plant,A113,3,,n
+Steam Power Plant,B113,N2 Cp,,s
+Steam Power Plant,C113,28.07,,n
+Steam Power Plant,D113,kj/kmol.K,,s
+Steam Power Plant,E113,28.072240000000001,C107+D107*$C$111+E107*$C$111^2+F107*$C$111^3,n
+Steam Power Plant,A114,4,,n
+Steam Power Plant,B114,H2O Cp,,s
+Steam Power Plant,C114,32.659999999999997,,n
+Steam Power Plant,D114,kj/kmol.K,,s
+Steam Power Plant,E114,32.657440000000001,C108+D108*$C$111+E108*$C$111^2+F108*$C$111^3,n
+Steam Power Plant,A115,5,,n
+Steam Power Plant,B115,Cp_mixture,,s
+Steam Power Plant,C115,31.37,,n
+Steam Power Plant,D115,kj/mol.K,,s
+Steam Power Plant,E115,31.093499999999999,0.14*C112+0.25*C114+0.61*C113,n
+Steam Power Plant,A116,6,,n
+Steam Power Plant,B116,Delta T,,s
+Steam Power Plant,C116,800,,n
+Steam Power Plant,D116,K,,s
+Steam Power Plant,A117,7,,n
+Steam Power Plant,B117,Heat per mol,,s
+Steam Power Plant,C117,24880,,n
+Steam Power Plant,D117,kJ/kmol,,s
+Steam Power Plant,E117,24874.799999999999,E115*800,n
+Steam Power Plant,A118,8,,n
+Steam Power Plant,B118,Mol flue gas,,s
+Steam Power Plant,C118,0.66,,n
+Steam Power Plant,D118,kmol/s,,s
+Steam Power Plant,E118,0.659967845659164,16420/C117,n
+Steam Power Plant,A119,9,,n
+Steam Power Plant,B119,Flue gas ratio,,s
+Steam Power Plant,C119,4.5,,n
+Steam Power Plant,A120,10,,n
+Steam Power Plant,B120,Mol CH4,,s
+Steam Power Plant,C120,0.14699999999999999,,n
+Steam Power Plant,D120,kmol/s,,s
+Steam Power Plant,E120,0.14666666666666667,C118/4.5,n
+Steam Power Plant,A121,11,,n
+Steam Power Plant,B121,MW CH4,,s
+Steam Power Plant,C121,16,,n
+Steam Power Plant,D121,g/mol,,s
+Steam Power Plant,A122,12,,n
+Steam Power Plant,B122,Mass CH4,,s
+Steam Power Plant,C122,2.35,,n
+Steam Power Plant,D122,kg/s,,s
+Steam Power Plant,E122,2.3519999999999999,C120*16,n
+Steam Power Plant,A124,Molar flow of each component in flue gas stream:,,s
+Steam Power Plant,A125,Step,,s
+Steam Power Plant,B125,Description,,s
+Steam Power Plant,C125,Value,,s
+Steam Power Plant,D125,Units,,s
+Steam Power Plant,E125,Excel Formula,,s
+Steam Power Plant,A126,1,,n
+Steam Power Plant,B126,Mol flue gas,,s
+Steam Power Plant,C126,0.66,,n
+Steam Power Plant,D126,kmol/s,,s
+Steam Power Plant,A127,2,,n
+Steam Power Plant,B127,CO2 fraction,,s
+Steam Power Plant,C127,0.14000000000000001,,n
+Steam Power Plant,D127,%,,s
+Steam Power Plant,A128,3,,n
+Steam Power Plant,B128,H2O fraction,,s
+Steam Power Plant,C128,0.25,,n
+Steam Power Plant,D128,%,,s
+Steam Power Plant,A129,4,,n
+Steam Power Plant,B129,N2 fraction,,s
+Steam Power Plant,C129,0.61,,n
+Steam Power Plant,D129,%,,s
+Steam Power Plant,A130,5,,n
+Steam Power Plant,B130,CO2,,s
+Steam Power Plant,C130,9.2399999999999996E-2,,n
+Steam Power Plant,D130,kmol/s,,s
+Steam Power Plant,E130,9.240000000000001E-2,C127*C126,n
+Steam Power Plant,A131,6,,n
+Steam Power Plant,B131,H2O,,s
+Steam Power Plant,C131,0.16500000000000001,,n
+Steam Power Plant,D131,kmol/s,,s
+Steam Power Plant,E131,0.16500000000000001,C126*C128,n
+Steam Power Plant,A132,7,,n
+Steam Power Plant,B132,N2,,s
+Steam Power Plant,C132,0.40260000000000001,,n
+Steam Power Plant,D132,kmol/s,,s
+Steam Power Plant,E132,0.40260000000000001,C126*C129,n
+Steam Power Plant,A133,8,,n
+Steam Power Plant,B133,CO2  MW,,s
+Steam Power Plant,C133,44,,n
+Steam Power Plant,D133,kg/kmol,,s
+Steam Power Plant,A134,9,,n
+Steam Power Plant,B134,H2O  MW,,s
+Steam Power Plant,C134,18,,n
+Steam Power Plant,D134,kg/kmol,,s
+Steam Power Plant,A135,10,,n
+Steam Power Plant,B135,N2  MW,,s
+Steam Power Plant,C135,28,,n
+Steam Power Plant,D135,kg/kmol,,s
+Steam Power Plant,A136,11,,n
+Steam Power Plant,B136,CO2 mass flow,,s
+Steam Power Plant,C136,4.07,,n
+Steam Power Plant,D136,kg/s,,s
+Steam Power Plant,E136,4.0655999999999999,C133*C130,n
+Steam Power Plant,A137,12,,n
+Steam Power Plant,B137,H2O mass flow,,s
+Steam Power Plant,C137,2.97,,n
+Steam Power Plant,D137,kg/s,,s
+Steam Power Plant,E137,2.97,C134*C131,n
+Steam Power Plant,A138,13,,n
+Steam Power Plant,B138,N2 mass flow,,s
+Steam Power Plant,C138,11.27,,n
+Steam Power Plant,D138,kg/s,,s
+Steam Power Plant,E138,11.2728,C135*C132,n
+Steam Power Plant,A139,14,,n
+Steam Power Plant,B139,1kg/s = 31536 tonnes/year,,s
+Steam Power Plant,C139,31536,,n
+Steam Power Plant,D139,t/y,,s
+Steam Power Plant,A140,15,,n
+Steam Power Plant,B140,CO2 mass flow,,s
+Steam Power Plant,C140,128400,,n
+Steam Power Plant,D140,t/y,,s
+Steam Power Plant,E140,128351.52,$C$139*C136,n
+Steam Power Plant,A141,16,,n
+Steam Power Plant,B141,H2O mass flow,,s
+Steam Power Plant,C141,93660,,n
+Steam Power Plant,D141,t/y,,s
+Steam Power Plant,E141,93661.920000000013,$C$139*C137,n
+Steam Power Plant,A142,17,,n
+Steam Power Plant,B142,N2 mass flow,,s
+Steam Power Plant,C142,355400,,n
+Steam Power Plant,D142,t/y,,s
+Steam Power Plant,E142,355410.72,$C$139*C138,n
+Steam Power Plant,A143,18,,n
+Steam Power Plant,B143,Total flue mass flow,,s
+Steam Power Plant,C143,577460,,n
+Steam Power Plant,D143,t/y,,s
+Steam Power Plant,E143,577460,SUM(C140:C142),n
+Steam Power Plant,A145,Pump work estimate:,,s
+Steam Power Plant,A147,m_extract = 60808*1000/31536000 = 1.93 kg/s,,s
+Steam Power Plant,A148,m_cond = (2.54*1000)/(2400-420) = 1.28 kg/s,,s
+Steam Power Plant,A149,m_total = 1.93 + 1.28 = 3.21 kg/s,,s
+Steam Power Plant,A151,DeltaP = (8 - 0.1)*100000 = 790000 Pa,,s
+Steam Power Plant,A152,v = 0.001 m^3/kg,,s
+Steam Power Plant,A153,eta_p = 0.75,,s
+Steam Power Plant,A155,W_p = (m_total*v*DeltaP)/eta_p,,s
+Steam Power Plant,A156,W_p = (3.21*0.001*790000)/0.75 = 3380 W,,s
+Steam Power Plant,A157,W_p = 0.00338 MW,,s
+Steam Power Plant,A159,Condenser branch steam flow calculation:,,s
+Steam Power Plant,A160,Step,,s
+Steam Power Plant,B160,Description,,s
+Steam Power Plant,D160,Value,,s
+Steam Power Plant,E160,Units,,s
+Steam Power Plant,F160,Excel Formula,,s
+Steam Power Plant,A161,1,,n
+Steam Power Plant,B161,Condenser duty (Q_cond),,s
+Steam Power Plant,D161,2.54,,n
+Steam Power Plant,E161,MW,,s
+Steam Power Plant,A162,2,,n
+Steam Power Plant,B162,Turbine exhaust enthalpy (h_turb_out),,s
+Steam Power Plant,D162,2400,,n
+Steam Power Plant,E162,kJ/kg,,s
+Steam Power Plant,A163,3,,n
+Steam Power Plant,B163,Condenser outlet enthalpy (h_cond),,s
+Steam Power Plant,D163,420,,n
+Steam Power Plant,E163,kJ/kg,,s
+Steam Power Plant,A164,4,,n
+Steam Power Plant,B164,Enthalpy difference (Δh),,s
+Steam Power Plant,D164,1980,,n
+Steam Power Plant,E164,kJ/kg,,s
+Steam Power Plant,F164,1980,2400-420,n
+Steam Power Plant,A165,5,,n
+Steam Power Plant,B165,Convert condenser duty to kJ/year,,s
+Steam Power Plant,D165,80053440000,,n
+Steam Power Plant,E165,kJ/year,,s
+Steam Power Plant,F165,80101440000,2.54*1000*31536000,n
+Steam Power Plant,A166,6,,n
+Steam Power Plant,B166,Condenser branch mass flow (kg/year),,s
+Steam Power Plant,D166,40431030.299999997,,n
+Steam Power Plant,E166,kg/year,,s
+Steam Power Plant,F166,40431030.303030305,80053440000/1980,n
+Steam Power Plant,A167,7,,n
+Steam Power Plant,B167,Condenser branch mass flow (t/year),,s
+Steam Power Plant,D167,40431.03,,n
+Steam Power Plant,E167,t/year,,s
+Steam Power Plant,F167,40431.030299999999,40431030.3/1000,n
+Steam Power Plant,A169,"Flue gas energy requirments for Q1 ,  Q2, & Q3:",,s
+Steam Power Plant,A170,Step,,s
+Steam Power Plant,B170,Description,,s
+Steam Power Plant,E170,Value,,s
+Steam Power Plant,F170,Units,,s
+Steam Power Plant,G170,Excel Formula,,s
+Steam Power Plant,A171,1,,n
+Steam Power Plant,B171,Power plant duty (Q1),,s
+Steam Power Plant,E171,19.317,,n
+Steam Power Plant,F171,MW,,s
+Steam Power Plant,A172,2,,n
+Steam Power Plant,B172,Water purification duty (Q2),,s
+Steam Power Plant,E172,7.29,,n
+Steam Power Plant,F172,MW,,s
+Steam Power Plant,A173,3,,n
+Steam Power Plant,B173,Flue gas heat capacity (Cp_mix),,s
+Steam Power Plant,E173,31.37,,n
+Steam Power Plant,F173,kJ/kmol.K,,s
+Steam Power Plant,A174,4,,n
+Steam Power Plant,B174,Flue gas temperature entering purification section,,s
+Steam Power Plant,E174,773,,n
+Steam Power Plant,F174,K,,s
+Steam Power Plant,A175,5,,n
+Steam Power Plant,B175,Stack exit temperature,,s
+Steam Power Plant,E175,473,,n
+Steam Power Plant,F175,K,,s
+Steam Power Plant,A176,6,,n
+Steam Power Plant,B176,Temperature drop across purification section,,s
+Steam Power Plant,E176,300,,n
+Steam Power Plant,F176,K,,s
+Steam Power Plant,G176,300,773-473,n
+Steam Power Plant,A177,7,,n
+Steam Power Plant,B177,Flue gas flowrate required (n_fg),,s
+Steam Power Plant,E177,0.77500000000000002,,n
+Steam Power Plant,F177,kmol/s,,s
+Steam Power Plant,G177,0.77462543831686326,(1000*7.29)/(31.37*(773-473)),n
+Steam Power Plant,A178,8,,n
+Steam Power Plant,B178,Natural gas flowrate (n_CH4),,s
+Steam Power Plant,E178,0.17199999999999999,,n
+Steam Power Plant,F178,kmol/s,,s
+Steam Power Plant,G178,0.17222222222222222,0.775/4.5,n
+Steam Power Plant,A179,9,,n
+Steam Power Plant,B179,Natural gas molecular weight,,s
+Steam Power Plant,E179,16,,n
+Steam Power Plant,F179,kg/kmol,,s
+Steam Power Plant,A180,10,,n
+Steam Power Plant,B180,Natural gas mass flow,,s
+Steam Power Plant,E180,2.75,,n
+Steam Power Plant,F180,kg/s,,s
+Steam Power Plant,G180,2.7519999999999998,0.172*16,n
+Steam Power Plant,A181,11,,n
+Steam Power Plant,B181,Flue gas heat capacity flowrate,,s
+Steam Power Plant,E181,24.31,,n
+Steam Power Plant,F181,kJ/s.K,,s
+Steam Power Plant,G181,24.31175,0.775*31.37,n
+Steam Power Plant,A182,12,,n
+Steam Power Plant,B182,Required temperature rise above 773 K to supply Q1,,s
+Steam Power Plant,E182,794.6,,n
+Steam Power Plant,F182,K,,s
+Steam Power Plant,G182,794.6112710818594,(19.317*1000)/24.31,n
+Steam Power Plant,A183,13,,n
+Steam Power Plant,B183,Required flue gas inlet temperature before boiler/HX1,,s
+Steam Power Plant,E183,1567.6,,n
+Steam Power Plant,F183,K,,s
+Steam Power Plant,G183,1567.6,773+794.6,n
+Steam Power Plant,A184,14,,n
+Steam Power Plant,B184,Required flue gas inlet temperature before boiler/HX1,,s
+Steam Power Plant,E184,1294.5999999999999,,n
+Steam Power Plant,F184,°C,,s
+Steam Power Plant,G184,1294.5999999999999,1567.6-273,n
+Steam Power Plant,A185,15,,n
+Steam Power Plant,B185,Total recoverable duty supplied to systems (Q1+Q2),,s
+Steam Power Plant,E185,26.606999999999999,,n
+Steam Power Plant,F185,MW,,s
+Steam Power Plant,G185,26.606999999999999,19.317+7.29,n
+Steam Power Plant,A187,Component flows for 200C case:,,s
+Steam Power Plant,A188,Step,,s
+Steam Power Plant,B188,Description,,s
+Steam Power Plant,C188,Value,,s
+Steam Power Plant,D188,Units,,s
+Steam Power Plant,E188,Excel Formula,,s
+Steam Power Plant,A189,1,,n
+Steam Power Plant,B189,Total flue gas flow,,s
+Steam Power Plant,C189,0.77500000000000002,,n
+Steam Power Plant,D189,kmol/s,,s
+Steam Power Plant,A190,2,,n
+Steam Power Plant,B190,CO2 fraction,,s
+Steam Power Plant,C190,0.14000000000000001,,n
+Steam Power Plant,D190,'-,,s
+Steam Power Plant,A191,3,,n
+Steam Power Plant,B191,H2O fraction,,s
+Steam Power Plant,C191,0.25,,n
+Steam Power Plant,D191,'-,,s
+Steam Power Plant,A192,4,,n
+Steam Power Plant,B192,N2 fraction,,s
+Steam Power Plant,C192,0.61,,n
+Steam Power Plant,D192,'-,,s
+Steam Power Plant,A193,5,,n
+Steam Power Plant,B193,CO2 molar flow,,s
+Steam Power Plant,C193,0.108,,n
+Steam Power Plant,D193,kmol/s,,s
+Steam Power Plant,E193,0.10850000000000001,0.775*0.14,n
+Steam Power Plant,A194,6,,n
+Steam Power Plant,B194,H2O molar flow,,s
+Steam Power Plant,C194,0.19400000000000001,,n
+Steam Power Plant,D194,kmol/s,,s
+Steam Power Plant,E194,0.19375000000000001,0.775*0.25,n
+Steam Power Plant,A195,7,,n
+Steam Power Plant,B195,N2 molar flow,,s
+Steam Power Plant,C195,0.47299999999999998,,n
+Steam Power Plant,D195,kmol/s,,s
+Steam Power Plant,E195,0.47275,0.775*0.61,n
+Steam Power Plant,A196,8,,n
+Steam Power Plant,B196,CO2 molecular weight,,s
+Steam Power Plant,C196,44,,n
+Steam Power Plant,D196,kg/kmol,,s
+Steam Power Plant,A197,9,,n
+Steam Power Plant,B197,H2O molecular weight,,s
+Steam Power Plant,C197,18,,n
+Steam Power Plant,D197,kg/kmol,,s
+Steam Power Plant,A198,10,,n
+Steam Power Plant,B198,N2 molecular weight,,s
+Steam Power Plant,C198,28,,n
+Steam Power Plant,D198,kg/kmol,,s
+Steam Power Plant,A199,11,,n
+Steam Power Plant,B199,CO2 mass flow,,s
+Steam Power Plant,C199,4.7699999999999996,,n
+Steam Power Plant,D199,kg/s,,s
+Steam Power Plant,E199,4.7519999999999998,0.108*44,n
+Steam Power Plant,A200,12,,n
+Steam Power Plant,B200,H2O mass flow,,s
+Steam Power Plant,C200,3.49,,n
+Steam Power Plant,D200,kg/s,,s
+Steam Power Plant,E200,3.492,0.194*18,n
+Steam Power Plant,A201,13,,n
+Steam Power Plant,B201,N2 mass flow,,s
+Steam Power Plant,C201,13.22,,n
+Steam Power Plant,D201,kg/s,,s
+Steam Power Plant,E201,13.244,0.473*28,n
+Steam Power Plant,A202,14,,n
+Steam Power Plant,B202,Conversion factor,,s
+Steam Power Plant,C202,31536,,n
+Steam Power Plant,D202,t/y per kg/s,,s
+Steam Power Plant,A203,15,,n
+Steam Power Plant,B203,CO2 mass flow,,s
+Steam Power Plant,C203,150455,,n
+Steam Power Plant,D203,t/y,,s
+Steam Power Plant,E203,150426.71999999997,4.77*31536,n
+Steam Power Plant,A204,16,,n
+Steam Power Plant,B204,H2O mass flow,,s
+Steam Power Plant,C204,110065,,n
+Steam Power Plant,D204,t/y,,s
+Steam Power Plant,E204,110060.64000000001,3.49*31536,n
+Steam Power Plant,A205,17,,n
+Steam Power Plant,B205,N2 mass flow,,s
+Steam Power Plant,C205,417344,,n
+Steam Power Plant,D205,t/y,,s
+Steam Power Plant,E205,416905.92000000004,13.22*31536,n
+Steam Power Plant,A206,18,,n
+Steam Power Plant,B206,Total flue gas mass flow,,s
+Steam Power Plant,C206,677864,,n
+Steam Power Plant,D206,t/y,,s
+Steam Power Plant,E206,677393.28,(4.77+3.49+13.22)*31536,n
+Steam Power Plant,A208,Case 2 at 150C:,,s
+Steam Power Plant,A209,Step,,s
+Steam Power Plant,B209,Description,,s
+Steam Power Plant,C209,Value,,s
+Steam Power Plant,D209,Units,,s
+Steam Power Plant,E209,Excel Formula,,s
+Steam Power Plant,A210,1,,n
+Steam Power Plant,B210,Power plant duty (Q1),,s
+Steam Power Plant,C210,19.317,,n
+Steam Power Plant,D210,MW,,s
+Steam Power Plant,A211,2,,n
+Steam Power Plant,B211,Water purification duty (Q2),,s
+Steam Power Plant,C211,7.29,,n
+Steam Power Plant,D211,MW,,s
+Steam Power Plant,A212,3,,n
+Steam Power Plant,B212,Flue gas heat capacity (Cp_mix),,s
+Steam Power Plant,C212,31.37,,n
+Steam Power Plant,D212,kJ/kmol.K,,s
+Steam Power Plant,A213,4,,n
+Steam Power Plant,B213,Flue gas temperature entering purification section,,s
+Steam Power Plant,C213,773,,n
+Steam Power Plant,D213,K,,s
+Steam Power Plant,A214,5,,n
+Steam Power Plant,B214,Stack exit temperature,,s
+Steam Power Plant,C214,423,,n
+Steam Power Plant,D214,K,,s
+Steam Power Plant,A215,6,,n
+Steam Power Plant,B215,Temperature drop across purification section,,s
+Steam Power Plant,C215,350,,n
+Steam Power Plant,D215,K,,s
+Steam Power Plant,E215,350,773-423,n
+Steam Power Plant,A216,7,,n
+Steam Power Plant,B216,Flue gas flowrate required (n_fg),,s
+Steam Power Plant,C216,0.66400000000000003,,n
+Steam Power Plant,D216,kmol/s,,s
+Steam Power Plant,E216,0.6639646614144542,(1000*7.29)/(31.37*(773-423)),n
+Steam Power Plant,A217,8,,n
+Steam Power Plant,B217,Natural gas flowrate (n_CH4),,s
+Steam Power Plant,C217,0.14799999999999999,,n
+Steam Power Plant,D217,kmol/s,,s
+Steam Power Plant,E217,0.14755555555555555,0.664/4.5,n
+Steam Power Plant,A218,9,,n
+Steam Power Plant,B218,Natural gas molecular weight,,s
+Steam Power Plant,C218,16,,n
+Steam Power Plant,D218,kg/kmol,,s
+Steam Power Plant,A219,10,,n
+Steam Power Plant,B219,Natural gas mass flow,,s
+Steam Power Plant,C219,2.36,,n
+Steam Power Plant,D219,kg/s,,s
+Steam Power Plant,E219,2.3679999999999999,0.148*16,n
+Steam Power Plant,A220,11,,n
+Steam Power Plant,B220,Flue gas heat capacity flowrate,,s
+Steam Power Plant,C220,20.83,,n
+Steam Power Plant,D220,kJ/s.K,,s
+Steam Power Plant,E220,20.829680000000003,0.664*31.37,n
+Steam Power Plant,A221,12,,n
+Steam Power Plant,B221,Required temperature rise above 773 K to supply Q1,,s
+Steam Power Plant,C221,927.5,,n
+Steam Power Plant,D221,K,,s
+Steam Power Plant,E221,927.36437830052819,(19.317*1000)/20.83,n
+Steam Power Plant,A222,13,,n
+Steam Power Plant,B222,Required flue gas inlet temperature before boiler/HX1,,s
+Steam Power Plant,C222,1700.5,,n
+Steam Power Plant,D222,K,,s
+Steam Power Plant,E222,1700.5,773+927.5,n
+Steam Power Plant,A223,14,,n
+Steam Power Plant,B223,Required flue gas inlet temperature before boiler/HX1,,s
+Steam Power Plant,C223,1427.5,,n
+Steam Power Plant,D223,°C,,s
+Steam Power Plant,E223,1427.5,1700.5-273,n
+Steam Power Plant,A224,15,,n
+Steam Power Plant,B224,Total recoverable duty supplied to systems (Q1+Q2),,s
+Steam Power Plant,C224,26.606999999999999,,n
+Steam Power Plant,D224,MW,,s
+Steam Power Plant,E224,26.606999999999999,19.317+7.29,n
+Steam Power Plant,A226,Lets stick with 200C environment outlet flue gas.,,s
+Steam Power Plant,A227,Thus enegry in Q3:,,s
+Steam Power Plant,A228,Step,,s
+Steam Power Plant,B228,Description,,s
+Steam Power Plant,C228,Value,,s
+Steam Power Plant,D228,Units,,s
+Steam Power Plant,E228,Excel Formula,,s
+Steam Power Plant,A229,1,,n
+Steam Power Plant,B229,Flue gas flowrate (n_fg),,s
+Steam Power Plant,C229,0.77500000000000002,,n
+Steam Power Plant,D229,kmol/s,,s
+Steam Power Plant,A230,2,,n
+Steam Power Plant,B230,Flue gas heat capacity (Cp_mix),,s
+Steam Power Plant,C230,31.37,,n
+Steam Power Plant,D230,kJ/kmol.K,,s
+Steam Power Plant,A231,3,,n
+Steam Power Plant,B231,Stack exit temperature,,s
+Steam Power Plant,C231,473,,n
+Steam Power Plant,D231,K,,s
+Steam Power Plant,A232,4,,n
+Steam Power Plant,B232,Residual flue gas energy to environment (Q3),,s
+Steam Power Plant,C232,11.5,,n
+Steam Power Plant,D232,MW,,s
+Steam Power Plant,E232,11.499457749999999,(0.775*31.37*473)/1000,n
+Steam Power Plant,A234,Final Values:,,s
+Steam Power Plant,A235,Parameter,,s
+Steam Power Plant,D235,Value,,s
+Steam Power Plant,E235,Units,,s
+Steam Power Plant,A236,Total product rate,,s
+Steam Power Plant,D236,25000,,n
+Steam Power Plant,E236,t/year,,s
+Steam Power Plant,A237,Total electricity demand,,s
+Steam Power Plant,D237,245200000,,n
+Steam Power Plant,E237,MJ/year,,s
+Steam Power Plant,A238,Total electrical power required,,s
+Steam Power Plant,D238,7.78,,n
+Steam Power Plant,E238,MW,,s
+Steam Power Plant,A239,"Total steam (mass) required, thus  water required from water purification plant.",,s
+Steam Power Plant,D239,60808.35,,n
+Steam Power Plant,E239,t/year,,s
+Steam Power Plant,A241,Process steam demand,,s
+Steam Power Plant,D241,4.5,,n
+Steam Power Plant,E241,MW,,s
+Steam Power Plant,A242,Total Heat required at boiler,,s
+Steam Power Plant,D242,16999,,n
+Steam Power Plant,E242,kj/s,,s
+Steam Power Plant,A243,Flue gas flow (power plant),,s
+Steam Power Plant,D243,0.66,,n
+Steam Power Plant,E243,kmol/s,,s
+Steam Power Plant,A244,CH4 mass flow,,s
+Steam Power Plant,D244,74109.600000000006,2.35*31536,n
+Steam Power Plant,E244,t/year,,s
+Steam Power Plant,A245,Flue gas mass flow (power plant),,s
+Steam Power Plant,D245,577460,,n
+Steam Power Plant,E245,t/year,,s

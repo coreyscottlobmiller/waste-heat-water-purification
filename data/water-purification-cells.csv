@@ -1,0 +1,1002 @@
+﻿worksheet,cell,saved_value,formula_text_without_equals,cell_type
+Water Purification System,A1,Water Purification System,,s
+Water Purification System,F1,Description:,,s
+Water Purification System,X1,Water Purification System Using Double-Effect Evaporation,,s
+Water Purification System,A2,"ENG215, S1: Project Two",,s
+Water Purification System,F2,A two-stage desalination process was designed to convert seawater into fresh water using waste heat from a steam power plant. The system provides the required boiler feedwater ccccccccccccccccccccccccccccccccc           dddddddddddddddddddddddddddddddd                                                                                                          ,,s
+Water Purification System,AQ2,DOF Analysis,,s
+Water Purification System,BH2,Known Variables,,s
+Water Purification System,BQ2,Thermodynamic Property Data,,s
+Water Purification System,BX2,Mass Balance Equations,,s
+Water Purification System,CC2,Energy Balance Equations,,s
+Water Purification System,CH2,Final Design Basis and Key Design Requirements,,s
+Water Purification System,CM2, Linear Interpolation Example,,s
+Water Purification System,A3,The following excel function was carried out by:,,s
+Water Purification System,O3,Energy Streams,,s
+Water Purification System,AQ3,Boundary,,s
+Water Purification System,AT3,Equations,,s
+Water Purification System,AW3,Unknowns,,s
+Water Purification System,AX3,Degree of Freedom,,s
+Water Purification System,BH3,Variable,,s
+Water Purification System,BI3,Description,,s
+Water Purification System,BJ3,Value,,s
+Water Purification System,BK3,Units,,s
+Water Purification System,BL3,Source,,s
+Water Purification System,BQ3,Stream,,s
+Water Purification System,BR3,Description,,s
+Water Purification System,BS3,T(K),,s
+Water Purification System,BT3,P(bar),,s
+Water Purification System,BU3,H(kJ/kg),,s
+Water Purification System,BV3,Property Source,,s
+Water Purification System,BX3,Boundary,,s
+Water Purification System,BY3,Unit,,s
+Water Purification System,BZ3,Equation Type,,s
+Water Purification System,CA3,Equation,,s
+Water Purification System,CC3,Boundary,,s
+Water Purification System,CD3,Unit,,s
+Water Purification System,CE3,Equation,,s
+Water Purification System,CF3,Description,,s
+Water Purification System,CH3,Parameter,,s
+Water Purification System,CI3,Value,,s
+Water Purification System,CJ3,Units,,s
+Water Purification System,CK3,Basis,,s
+Water Purification System,CM3,Parameter,,s
+Water Purification System,CN3,Value,,s
+Water Purification System,O4,Liquid/Material Streams,,s
+Water Purification System,AQ4,Overall System Boundary,,s
+Water Purification System,AT4,Liquid water/Saltwater balance,,s
+Water Purification System,AV4,8.4983753367851023E-10,Q36-Y31-AL13-AL26,n
+Water Purification System,AW4,M1,,s
+Water Purification System,AX4,3-3=0,,s
+Water Purification System,AY4,(Fully Specified),,s
+Water Purification System,BH4,S9,,s
+Water Purification System,BI4,Boiler Feedwater Requirement,,s
+Water Purification System,BJ4,60808,,n
+Water Purification System,BK4,t/y,,s
+Water Purification System,BL4,Steam power plant calculations,,s
+Water Purification System,BQ4,S1,,s
+Water Purification System,BR4,Seawater Feed,,s
+Water Purification System,BS4,298,,n
+Water Purification System,BT4,1,,n
+Water Purification System,BU4,105,,n
+Water Purification System,BV4,Assumed liquid water value,,s
+Water Purification System,BX4,Overall,,s
+Water Purification System,BY4,Entire System,,s
+Water Purification System,BZ4,Overall Mass Balance,,s
+Water Purification System,CA4,M1 = M5 + M9 + M10,,s
+Water Purification System,CC4,IB1,,s
+Water Purification System,CD4,Evaporator 1,,s
+Water Purification System,CE4,(M1/8.76) ∙ H1 + Q1 ∙ (3.6 ∙ 10^6) = (M2/8.76) ∙ H2 + (M3/8.76) ∙ H3,,s
+Water Purification System,CF4,Heat from flue gas evaporates part of the seawater feed,,s
+Water Purification System,CH4,Sodium Silicate Production,,s
+Water Purification System,CI4,25000,,n
+Water Purification System,CJ4,t/y,,s
+Water Purification System,CK4,Specified annual production target from Project 1,,s
+Water Purification System,CM4,Required Pressure (P),,s
+Water Purification System,CN4,0.6 bar,,s
+Water Purification System,O5,Gas/Vapour Streams,,s
+Water Purification System,T5,S2: Water Vapour  to Evaporator 2,,s
+Water Purification System,AB5,S4: Water Vapour,,s
+Water Purification System,AE5,C1: Condenser,,s
+Water Purification System,AI5,Q2: Heat Removed in Condenser(MW) =,,s
+Water Purification System,AL5,1.349721695027718,,n
+Water Purification System,AT5,Salt Balance,,s
+Water Purification System,AV5,2.2484457495011156E-3,Q36*Q40-Y31*Y35,n
+Water Purification System,AW5,M5,,s
+Water Purification System,BH5,S10,,s
+Water Purification System,BI5,Site Water Requirement,,s
+Water Purification System,BJ5,87.6,,n
+Water Purification System,BK5,t/y,,s
+Water Purification System,BL5,Design specification,,s
+Water Purification System,BQ5,S2,,s
+Water Purification System,BR5,Vapour from E1,,s
+Water Purification System,BS5,359,,n
+Water Purification System,BT5,0.6,,n
+Water Purification System,BU5,2653,,n
+Water Purification System,BV5,Steam table/Interpolation,,s
+Water Purification System,BX5,Overall,,s
+Water Purification System,BY5,Entire System,,s
+Water Purification System,BZ5,Salt Balance,,s
+Water Purification System,CA5,M1∙Salt%1 = M5∙Salt%5,,s
+Water Purification System,CC5,IB2,,s
+Water Purification System,CD5,Evaporator 2,,s
+Water Purification System,CE5,(M3/8.76) ∙  H3 + Q2 ∙ (3.6 ∙ 10^6) = (M4/8.76) ∙ H4 + (M5/8.76) ∙  H5,,s
+Water Purification System,CF5,Heat from the intitial vapour evaporates additional water,,s
+Water Purification System,CH5,Boiler Feedwater Requirement,,s
+Water Purification System,CI5,60808,,n
+Water Purification System,CJ5,t/y,,s
+Water Purification System,CK5,Determined from steam power plant calculations,,s
+Water Purification System,CM5,Lower Steam Table Pressure (P1),,s
+Water Purification System,CN5,0.5 bar,,s
+Water Purification System,AE6,P(bar) = ,,s
+Water Purification System,AF6,0.2,,n
+Water Purification System,AT6,Water Balance,,s
+Water Purification System,AV6,-2.2484440938512762E-3,Q36*Q41-Y31*Y36-AL13-AL26,n
+Water Purification System,AW6,Q2,,s
+Water Purification System,BH6,Salt%1,,s
+Water Purification System,BI6,Seawater salt fraction,,s
+Water Purification System,BJ6,3.5000000000000003E-2,,n
+Water Purification System,BK6,wt%,,s
+Water Purification System,BL6,Assumed seawater composition,,s
+Water Purification System,BQ6,S3,,s
+Water Purification System,BR6,Brine from E1,,s
+Water Purification System,BS6,359,,n
+Water Purification System,BT6,0.6,,n
+Water Purification System,BU6,360,,n
+Water Purification System,BV6,Steam table/Interpolation,,s
+Water Purification System,BX6,Overall,,s
+Water Purification System,BY6,Entire System,,s
+Water Purification System,BZ6,Water Balance,,s
+Water Purification System,CA6,M1∙Water%1 = M5∙Water%5 + M9 + M10,,s
+Water Purification System,CC6,IB3,,s
+Water Purification System,CD6,Condenser,,s
+Water Purification System,CE6,Q2 ∙  (3.6 ∙  10^6) = (M4/8.76) ∙ (H4-H6),,s
+Water Purification System,CF6,Heat removed when the secondary vapour condenses,,s
+Water Purification System,CH6,Site Water Requirement,,s
+Water Purification System,CI6,87.6,,n
+Water Purification System,CJ6,t/y,,s
+Water Purification System,CK6,Additional freshwater supplied for site use,,s
+Water Purification System,CM6,Upper Steam Table Pressure (P2),,s
+Water Purification System,CN6,0.7 bar,,s
+Water Purification System,T7,M2(t/y) =,,s
+Water Purification System,U7,42844.360231383616,,n
+Water Purification System,AB7,M4(t/y) =,,s
+Water Purification System,AC7,18051.239768614989,,n
+Water Purification System,BH7,Water%1,,s
+Water Purification System,BI7,Seawater water fraction,,s
+Water Purification System,BJ7,0.96499999999999997,,n
+Water Purification System,BK7,wt%,,s
+Water Purification System,BL7,Assumed seawater composition,,s
+Water Purification System,BQ7,S4,,s
+Water Purification System,BR7,Vapour from E2,,s
+Water Purification System,BS7,333,,n
+Water Purification System,BT7,0.2,,n
+Water Purification System,BU7,2609,,n
+Water Purification System,BV7,Steam table/Interpolation,,s
+Water Purification System,BX7,IB1,,s
+Water Purification System,BY7,Evaporator 1,,s
+Water Purification System,BZ7,Liquid Mass Balance,,s
+Water Purification System,CA7,M1 = M2 + M3,,s
+Water Purification System,CC7,Overall,,s
+Water Purification System,CD7,Entire System,,s
+Water Purification System,CE7,Qtotal =Q1 + Q2,,s
+Water Purification System,CF7,Total thermal energy required for the entire system,,s
+Water Purification System,CH7,Total Freshwater Production,,s
+Water Purification System,CI7,60895.6,,n
+Water Purification System,CJ7,t/y,,s
+Water Purification System,CK7,Sum of boiler and site water demands,,s
+Water Purification System,CM7,Enthalpy at 0.5 bar (H1),,s
+Water Purification System,CN7,2645 kJ/kg,,s
+Water Purification System,A8,Design Assumptions:,,s
+Water Purification System,T8,T2(K) =,,s
+Water Purification System,U8,359,,n
+Water Purification System,W8,Overall System Boundary,,s
+Water Purification System,AB8,T4(K) =,,s
+Water Purification System,AC8,333,,n
+Water Purification System,AQ8,Inner Boundary 1 (IB1),,s
+Water Purification System,AT8,Liquid Mass Balance,,s
+Water Purification System,AV8,0,Q36-U7-V27,n
+Water Purification System,AW8,M2,,s
+Water Purification System,AX8,4-4=0 ,,s
+Water Purification System,AY8,(Fully Specified),,s
+Water Purification System,BH8,P1,,s
+Water Purification System,BI8,Seawater feed pressure,,s
+Water Purification System,BJ8,1,,n
+Water Purification System,BK8,bar,,s
+Water Purification System,BL8,Assumption,,s
+Water Purification System,BQ8,S5,,s
+Water Purification System,BR8,Concentrated Brine,,s
+Water Purification System,BS8,333,,n
+Water Purification System,BT8,0.2,,n
+Water Purification System,BU8,251,,n
+Water Purification System,BV8,Steam table/Interpolation,,s
+Water Purification System,BX8,IB1,,s
+Water Purification System,BY8,Evaporator 1,,s
+Water Purification System,BZ8,Salt Balance,,s
+Water Purification System,CA8,M1∙Salt%1 = M3∙Salt%3,,s
+Water Purification System,CH8,Seawater Feed Requirement,,s
+Water Purification System,CI8,350352.9,,n
+Water Purification System,CJ8,t/y,,s
+Water Purification System,CK8,Determined through overall mass and salt balances,,s
+Water Purification System,CM8,Enthalpy at 0.7 bar (H2),,s
+Water Purification System,CN8,2661 kJ/kg,,s
+Water Purification System,A9,∙Steady-state Operation,,s
+Water Purification System,T9,P2(bar) =,,s
+Water Purification System,U9,0.6,,n
+Water Purification System,AB9,P4(bar) =,,s
+Water Purification System,AC9,0.2,,n
+Water Purification System,AE9,IB 3,,s
+Water Purification System,AT9,Salt Balance,,s
+Water Purification System,AV9,1.935927735758014E-3,Q36*Q40-V27*V31,n
+Water Purification System,AW9,M3,,s
+Water Purification System,BH9,T1,,s
+Water Purification System,BI9,Seawater feed temperature,,s
+Water Purification System,BJ9,298,,n
+Water Purification System,BK9,K ,,s
+Water Purification System,BL9,Assumption,,s
+Water Purification System,BQ9,S6,,s
+Water Purification System,BR9,Freshwater Product,,s
+Water Purification System,BS9,333,,n
+Water Purification System,BT9,0.2,,n
+Water Purification System,BU9,251,,n
+Water Purification System,BV9,Steam table/Interpolation,,s
+Water Purification System,BX9,IB1,,s
+Water Purification System,BY9,Evaporator 1,,s
+Water Purification System,BZ9,Water Balance,,s
+Water Purification System,CA9,M1∙Water%1 = M2 + M3∙Water%3,,s
+Water Purification System,CH9,Concentrated Brine Discharge,,s
+Water Purification System,CI9,289457.3,,n
+Water Purification System,CJ9,t/y,,s
+Water Purification System,CK9,Calculated outlet stream from entire system,,s
+Water Purification System,CM9,General Interpolation Equation,,s
+Water Purification System,CN9,H = H1 + (P - P1) / (P2 - P1) ∙ (H2 - H1),,s
+Water Purification System,A10,∙ No accumulation,,s
+Water Purification System,R10,IB 1,,s
+Water Purification System,T10,H2(kJ/kg) =,,s
+Water Purification System,U10,2653,,n
+Water Purification System,Y10,IB 2,,s
+Water Purification System,AB10,H4(kJ/kg) =,,s
+Water Purification System,AC10,2609,,n
+Water Purification System,AF10,S6: Fresh Water Product,,s
+Water Purification System,AT10,Water Balance,,s
+Water Purification System,AV10,-1.9359278376214206E-3,Q36*Q41-(U7+V27*V32),n
+Water Purification System,AW10,Salt%3,,s
+Water Purification System,BH10,P2,,s
+Water Purification System,BI10,Evaporator 1 pressure,,s
+Water Purification System,BJ10,0.6,,n
+Water Purification System,BK10,bar ,,s
+Water Purification System,BL10,Design specification,,s
+Water Purification System,BQ10,S7,,s
+Water Purification System,BR10,Condensed Steam,,s
+Water Purification System,BS10,359,,n
+Water Purification System,BT10,0.6,,n
+Water Purification System,BU10,360,,n
+Water Purification System,BV10,Steam table/Interpolation,,s
+Water Purification System,BX10,IB1,,s
+Water Purification System,BY10,Evaporator 1,,s
+Water Purification System,BZ10,Composition Relation,,s
+Water Purification System,CA10,Salt%3 + Water%3 =1,,s
+Water Purification System,CH10,Heat Input to E1,,s
+Water Purification System,CI10,7.29,,n
+Water Purification System,CJ10,MW,,s
+Water Purification System,CK10,Recovered Waste heat from steam power plant flue gas,,s
+Water Purification System,CM10,Interpolated Enthalpy at 0.6 bar,,s
+Water Purification System,CN10,2653 kJ/kg,,s
+Water Purification System,A11,∙ No salt carried into the vapour streams,,s
+Water Purification System,T11,Salt(%) =,,s
+Water Purification System,U11,0,,n
+Water Purification System,AB11,Salt(%) =,,s
+Water Purification System,AC11,0,,n
+Water Purification System,AF11,M6(t/y) =,,s
+Water Purification System,AG11,18051.239768614985,,n
+Water Purification System,AK11,S9: Boiler Feedwater to steam power plant,,s
+Water Purification System,AT11,Brine Composition Relationship,,s
+Water Purification System,AV11,-3.3306690738754696E-16,1-V32-V31,n
+Water Purification System,AW11,Water%3,,s
+Water Purification System,BH11,T2,,s
+Water Purification System,BI11,Vaport temperature from E1,,s
+Water Purification System,BJ11,359,,n
+Water Purification System,BK11,K ,,s
+Water Purification System,BL11,Steam table,,s
+Water Purification System,BQ11,S8,,s
+Water Purification System,BR11,Total freshwater,,s
+Water Purification System,BS11,346,,n
+Water Purification System,BT11,0.2,,n
+Water Purification System,BU11,267,,n
+Water Purification System,BV11,Mixed stream calculation,,s
+Water Purification System,BX11,IB2,,s
+Water Purification System,BY11,Evaporator 2,,s
+Water Purification System,BZ11,Mass Balance,,s
+Water Purification System,CA11,M3 = M4 + M5,,s
+Water Purification System,CH11,Heat Removed to E2,,s
+Water Purification System,CI11,1.35,,n
+Water Purification System,CJ11,MW,,s
+Water Purification System,CK11,Determined from condenser energy balance,,s
+Water Purification System,A12,∙ Fresh water streams are pure H20,,s
+Water Purification System,O12,E1: Evaporator 1,,s
+Water Purification System,T12,Water(%) =,,s
+Water Purification System,U12,1,,n
+Water Purification System,W12,E2: Evaporator 2,,s
+Water Purification System,AB12,Water(%) =,,s
+Water Purification System,AC12,1,,n
+Water Purification System,AF12,T6(K) =,,s
+Water Purification System,AG12,333,,n
+Water Purification System,BH12,H2,,s
+Water Purification System,BI12,Vapour enthalpy from E1,,s
+Water Purification System,BJ12,2653,,n
+Water Purification System,BK12,kJ/kg,,s
+Water Purification System,BL12,Steam table/Interpolation,,s
+Water Purification System,BQ12,S9,,s
+Water Purification System,BR12,Boiler Feedwater,,s
+Water Purification System,BS12,346,,n
+Water Purification System,BT12,0.2,,n
+Water Purification System,BU12,267,,n
+Water Purification System,BV12,Same as S8 after splitter,,s
+Water Purification System,BX12,IB2,,s
+Water Purification System,BY12,Evaporator 2,,s
+Water Purification System,BZ12,Salt Balance,,s
+Water Purification System,CA12,M3∙Salt%3 = M5∙Salt%5,,s
+Water Purification System,CH12,Total Thermal Energy,,s
+Water Purification System,CI12,8.64,,n
+Water Purification System,CJ12,MW,,s
+Water Purification System,CK12,Total heat within the system,,s
+Water Purification System,A13,∙ Heat losses neglected intially,,s
+Water Purification System,O13,P(bar) =,,s
+Water Purification System,P13,0.6,,n
+Water Purification System,W13,P(bar) =,,s
+Water Purification System,X13,0.2,,n
+Water Purification System,AF13,P6(bar) =,,s
+Water Purification System,AG13,0.2,,n
+Water Purification System,AK13,M9(t/y) =,,s
+Water Purification System,AL13,60808,,n
+Water Purification System,AQ13,Inner Boundary 2 (IB2),,s
+Water Purification System,AT13,Condensation Balance,,s
+Water Purification System,AV13,0,U7-AC19,n
+Water Purification System,AW13,M4,,s
+Water Purification System,AX13,4-4=0,,s
+Water Purification System,AY13,(Fully Specified),,s
+Water Purification System,BH13,P3,,s
+Water Purification System,BI13,Brine pressure from E1,,s
+Water Purification System,BJ13,0.6,,n
+Water Purification System,BK13,bar,,s
+Water Purification System,BL13,Design specification,,s
+Water Purification System,BQ13,S10,,s
+Water Purification System,BR13,Site water,,s
+Water Purification System,BS13,346,,n
+Water Purification System,BT13,0.2,,n
+Water Purification System,BU13,267,,n
+Water Purification System,BV13,Same as S8 after splitter,,s
+Water Purification System,BX13,IB2,,s
+Water Purification System,BY13,Evaporator 2,,s
+Water Purification System,BZ13,Water Balance,,s
+Water Purification System,CA13,M3∙Water%3 = M4 + M5∙Water%5,,s
+Water Purification System,CH13,E1  Operating Pressure,,s
+Water Purification System,CI13,0.6,,n
+Water Purification System,CJ13,bar,,s
+Water Purification System,CK13,Design Operating Condition,,s
+Water Purification System,A14,∙ Kinetic and potential energy changes neglected,,s
+Water Purification System,AF14,H6(kJ/kg) =,,s
+Water Purification System,AG14,251,,n
+Water Purification System,AK14,T9(K) =,,s
+Water Purification System,AL14,346,AG20,n
+Water Purification System,AT14,Salt Balance,,s
+Water Purification System,AV14,3.1251801374310162E-4,V27*V31-Y31*Y35,n
+Water Purification System,AW14,M5,,s
+Water Purification System,BH14,H3,,s
+Water Purification System,BI14,Brine enthalpy,,s
+Water Purification System,BJ14,360,,n
+Water Purification System,BK14,K,,s
+Water Purification System,BL14,Steam table/Interpolation,,s
+Water Purification System,BQ14,S11,,s
+Water Purification System,BR14,Hot flue gas input,,s
+Water Purification System,BS14,773,,n
+Water Purification System,BT14,1,,n
+Water Purification System,BU14,938,,n
+Water Purification System,BV14,Flue gas property calculation,,s
+Water Purification System,BX14,IB2,,s
+Water Purification System,BY14,Evaporator 2,,s
+Water Purification System,BZ14,Composition Relation,,s
+Water Purification System,CA14,Salt%5 + Water%5 =1,,s
+Water Purification System,CH14,E2 Operating Pressure,,s
+Water Purification System,CI14,0.2,,n
+Water Purification System,CJ14,bar,,s
+Water Purification System,CK14,Design Operating Condition,,s
+Water Purification System,A15,∙ Salt is assumed non-volatile and remains in the liquid phase,,s
+Water Purification System,AD15,IB 4,,s
+Water Purification System,AF15,Salt(%) =,,s
+Water Purification System,AG15,0,,n
+Water Purification System,AH15,IB 5,,s
+Water Purification System,AK15,P9(bar) =,,s
+Water Purification System,AL15,0.2,AG21,n
+Water Purification System,AT15,Water Balance,,s
+Water Purification System,AV15,-3.1251489417627454E-4,V27*V32-AC7-Y31*Y36,n
+Water Purification System,AW15,Salt%5,,s
+Water Purification System,BH15,P4,,s
+Water Purification System,BI15,Evaporator 2 pressure,,s
+Water Purification System,BJ15,0.2,,n
+Water Purification System,BK15,bar,,s
+Water Purification System,BL15,Design specification,,s
+Water Purification System,BQ15,S12,,s
+Water Purification System,BR15,Flue gas output ,,s
+Water Purification System,BS15,473,,n
+Water Purification System,BT15,1,,n
+Water Purification System,BU15,540,,n
+Water Purification System,BV15,Flue gas property calculation,,s
+Water Purification System,BX15,IB3,,s
+Water Purification System,BY15,Condenser,,s
+Water Purification System,BZ15,Mass Balance,,s
+Water Purification System,CA15,M4 = M5,,s
+Water Purification System,CH15,Condenser Operating Pressure,,s
+Water Purification System,CI15,0.2,,n
+Water Purification System,CJ15,bar,,s
+Water Purification System,CK15,Design Operating Condition,,s
+Water Purification System,A16,"∙ Flue Gas compostion is fixed at C02 = 14 mol%, H2O = 25 mol%, N2 = 61 mol%",,s
+Water Purification System,AF16,Water(%) =,,s
+Water Purification System,AG16,1,,n
+Water Purification System,AK16,H9(kJ/kg) =,,s
+Water Purification System,AL16,267,AG22,n
+Water Purification System,AT16,Brine Composition Relationship,,s
+Water Purification System,AV16,2.6645352591003757E-15,1-Y35-Y36,n
+Water Purification System,AW16,Water%5,,s
+Water Purification System,BH16,T4,,s
+Water Purification System,BI16,Vapour temperature from E2,,s
+Water Purification System,BJ16,333,,n
+Water Purification System,BK16,K,,s
+Water Purification System,BL16,Steam table,,s
+Water Purification System,BX16,IB4,,s
+Water Purification System,BY16,Mixer,,s
+Water Purification System,BZ16,Liquid Balance,,s
+Water Purification System,CA16,M8 = M6 + M7,,s
+Water Purification System,CH16,Seawater salt concentration,,s
+Water Purification System,CI16,3.5,,n
+Water Purification System,CJ16,wt%,,s
+Water Purification System,CK16,Assumed Average Seawater composition,,s
+Water Purification System,A17,"∙ The stream enthalpies, temperatures, and pressures, are determined via the Physical Properties Tables",,s
+Water Purification System,AK17,Salt(%) =,,s
+Water Purification System,AL17,0,,n
+Water Purification System,BH17,H4,,s
+Water Purification System,BI17,Vapour enthalpy from E2,,s
+Water Purification System,BJ17,2609,,n
+Water Purification System,BK17,kJ/kg,,s
+Water Purification System,BL17,Steam table/Interpolation,,s
+Water Purification System,BX17,IB5,,s
+Water Purification System,BY17,Splitter,,s
+Water Purification System,BZ17,Liquid Balance,,s
+Water Purification System,CA17,M8 = M9 + M10,,s
+Water Purification System,CH17,Seawater water concentration,,s
+Water Purification System,CI17,96.5,,n
+Water Purification System,CJ17,wt%,,s
+Water Purification System,CK17,Assumed Average Seawater composition,,s
+Water Purification System,A18,∙ The splitter sends fresh water to the boiler feedwater stream and site water stream according to the fraction,,s
+Water Purification System,M18,Q1: E2 Heat Input to Evaporator 1 (MW) =,,s
+Water Purification System,AB18,S7: Condensed Steam,,s
+Water Purification System,AF18,S8: Total Fresh Water,,s
+Water Purification System,AK18,Water(%) =,,s
+Water Purification System,AL18,1,,n
+Water Purification System,AQ18,Inner Boundary 3 (IB3),,s
+Water Purification System,AT18,Mass Balance,,s
+Water Purification System,AV18,0,AC7-AG11,n
+Water Purification System,AW18,M6,,s
+Water Purification System,AX18,2-2=0,,s
+Water Purification System,AY18,(Fully Specified),,s
+Water Purification System,BH18,P5,,s
+Water Purification System,BI18,Final brine pressure,,s
+Water Purification System,BJ18,0.2,,n
+Water Purification System,BK18,bar,,s
+Water Purification System,BL18,Design specification,,s
+Water Purification System,CH18,Flue gas temperature (Input),,s
+Water Purification System,CI18,773,,n
+Water Purification System,CJ18,K,,s
+Water Purification System,CK18,Supplied by Steam Power Plant,,s
+Water Purification System,A19,∙ Evaporator 1 operates at 0.6 bar,,s
+Water Purification System,P19,7.29,7.29,n
+Water Purification System,AB19,M7(t/y) =,,s
+Water Purification System,AC19,42844.360231383616,,n
+Water Purification System,AF19,M8(t/y) =,,s
+Water Purification System,AG19,60895.6,AL13+AL26,n
+Water Purification System,AT19,Energy Balance,,s
+Water Purification System,AV19,0,AL5*3600000-(AC7/8.76)*(AC10-AG14),n
+Water Purification System,AW19,Q2,,s
+Water Purification System,BH19,H5,,s
+Water Purification System,BI19,Final brine enthalpy,,s
+Water Purification System,BJ19,251,,n
+Water Purification System,BK19,kJ/kg,,s
+Water Purification System,BL19,Steam table/Interpolation,,s
+Water Purification System,CH19,Flue gas temperature (Output),,s
+Water Purification System,CI19,473,,n
+Water Purification System,CJ19,K,,s
+Water Purification System,CK19,Assumed after heat recovery,,s
+Water Purification System,A20,∙ Evaporator 2 operates at 0.2 bar,,s
+Water Purification System,AB20,T7(K) =,,s
+Water Purification System,AC20,359,,n
+Water Purification System,AF20,T8(K) =,,s
+Water Purification System,AG20,346,,n
+Water Purification System,BH20,P6,,s
+Water Purification System,BI20,Condenser pressure,,s
+Water Purification System,BJ20,0.2,,n
+Water Purification System,BK20,bar,,s
+Water Purification System,BL20,Design specification,,s
+Water Purification System,CH20,Flue gas composition (CO2),,s
+Water Purification System,CI20,14,,n
+Water Purification System,CJ20,mol%,,s
+Water Purification System,CK20,Project Brief,,s
+Water Purification System,A21,∙ Condenser operates at 0.2 bar,,s
+Water Purification System,AB21,P7(bar) =,,s
+Water Purification System,AC21,0.6,,n
+Water Purification System,AF21,P8(bar) =,,s
+Water Purification System,AG21,0.2,,n
+Water Purification System,AQ21,Inner Boundary 4 (IB4),,s
+Water Purification System,AT21,Liquid Balance,,s
+Water Purification System,AV21,0,U7-AC19,n
+Water Purification System,AW21,M7,,s
+Water Purification System,AX21,1-1=0 ,,s
+Water Purification System,AY21,(Fully Specified),,s
+Water Purification System,BH21,H6,,s
+Water Purification System,BI21,Condensate enthalpy,,s
+Water Purification System,BJ21,251,,n
+Water Purification System,BK21,kJ/kg,,s
+Water Purification System,BL21,Steam table/Interpolation,,s
+Water Purification System,CH21,Flue gas composition (H2O),,s
+Water Purification System,CI21,25,,n
+Water Purification System,CJ21,mol%,,s
+Water Purification System,CK21,Project Brief,,s
+Water Purification System,A22,∙ Vapour streams are saturated water vapour,,s
+Water Purification System,N22,S11: Hot Flue Gas Input,,s
+Water Purification System,AB22,H7(kJ/kg) =,,s
+Water Purification System,AC22,360,,n
+Water Purification System,AF22,H8(kJ/kg) =,,s
+Water Purification System,AG22,267,,n
+Water Purification System,BH22,H7,,s
+Water Purification System,BI22,Condensed vapour enthalpy,,s
+Water Purification System,BJ22,360,,n
+Water Purification System,BK22,kJ/kg,,s
+Water Purification System,BL22,Steam table/Interpolation,,s
+Water Purification System,CH22,Flue gas composition (N2),,s
+Water Purification System,CI22,61,,n
+Water Purification System,CJ22,mol%,,s
+Water Purification System,CK22,Project Brief,,s
+Water Purification System,A23,∙ Condensate/fresh water streams are saturated liquid water,,s
+Water Purification System,AB23,Salt(%) =,,s
+Water Purification System,AC23,0,,n
+Water Purification System,AF23,Salt(%) =,,s
+Water Purification System,AG23,0,,n
+Water Purification System,AQ23,Inner Boundary 5 (IB5),,s
+Water Purification System,AT23,Liquid Balance,,s
+Water Purification System,AV23,0,,n
+Water Purification System,AW23,M10,,s
+Water Purification System,AX23,1-1=0,,s
+Water Purification System,AY23,(Fully Specified),,s
+Water Purification System,BH23,H8,,s
+Water Purification System,BI23,Mixed freshwater enthalpy,,s
+Water Purification System,BJ23,267,,n
+Water Purification System,BK23,kJ/kg,,s
+Water Purification System,BL23,Steam table/Interpolation,,s
+Water Purification System,A24,∙ Fresh water produced by the condenser is completely mixed before entering the splitter,,s
+Water Purification System,O24,M11(t/y) =,,s
+Water Purification System,P24,577459.19999999995,65920*8.76,n
+Water Purification System,AB24,Water(%) =,,s
+Water Purification System,AC24,1,,n
+Water Purification System,AF24,Water(%) =,,s
+Water Purification System,AG24,1,,n
+Water Purification System,AK24,S10: Fresh water for site,,s
+Water Purification System,BH24,CO2,,s
+Water Purification System,BI24,Flue gas composition,,s
+Water Purification System,BJ24,14,,n
+Water Purification System,BK24,mol%,,s
+Water Purification System,BL24,Project brief,,s
+Water Purification System,A25,∙ The condenser completely condenses the incoming water vapour,,s
+Water Purification System,O25,T11(K) =,,s
+Water Purification System,P25,773,,n
+Water Purification System,AQ25,Total Error,,s
+Water Purification System,AR25,1.7801974990175687E-5,SUMSQ(AV4:AV21),n
+Water Purification System,BH25,H2O,,s
+Water Purification System,BI25,Flue gas composition,,s
+Water Purification System,BJ25,25,,n
+Water Purification System,BK25,moL%,,s
+Water Purification System,BL25,Project brief,,s
+Water Purification System,A26,∙ Seawater is assumed to enter at: T = 298 K and P = 1 bar,,s
+Water Purification System,O26,P11(bar) =,,s
+Water Purification System,P26,1,,n
+Water Purification System,U26,S3: Brine,,s
+Water Purification System,AD26,M1: Mixer ,,s
+Water Purification System,AH26,SP1: Splitter,,s
+Water Purification System,AK26,M10(t/y) =,,s
+Water Purification System,AL26,87.6,10*8.76,n
+Water Purification System,BH26,N2,,s
+Water Purification System,BI26,Flue gas composition,,s
+Water Purification System,BJ26,61,,n
+Water Purification System,BK26,mol%,,s
+Water Purification System,BL26,Project brief,,s
+Water Purification System,A27,"∙ The splitter does not change the temperature, pressure, and enthalpy therefore,S8, S9, and S10 have the same properties",,s
+Water Purification System,O27,H11(kJ/kg) =,,s
+Water Purification System,P27,938,,n
+Water Purification System,U27,M3(t/y) =,,s
+Water Purification System,V27,307508.51947122591,,n
+Water Purification System,AK27,T10(K) =,,s
+Water Purification System,AL27,346,AL14,n
+Water Purification System,BH27,Q1,,s
+Water Purification System,BI27,Heat supplied to E1,,s
+Water Purification System,BJ27,7.29,,n
+Water Purification System,BK27,MW,,s
+Water Purification System,BL27,Steam power plant calculations,,s
+Water Purification System,A28,"∙ Flue gas enters and exits as a gas stream, with no change in compositione evaporator",,s
+Water Purification System,O28,C02(mol%) =,,s
+Water Purification System,P28,0.14000000000000001,,n
+Water Purification System,U28,T3(K) =,,s
+Water Purification System,V28,359,,n
+Water Purification System,AK28,P10(bar) =,,s
+Water Purification System,AL28,0.2,AL15,n
+Water Purification System,A29,∙ Brine streams contain only water and dissolved salt,,s
+Water Purification System,O29,H2O(mol%) =,,s
+Water Purification System,P29,0.25,,n
+Water Purification System,U29,P3(bar) =,,s
+Water Purification System,V29,0.6,,n
+Water Purification System,AK29,H10(kJ/kg) =,,s
+Water Purification System,AL29,267,AL16,n
+Water Purification System,BH29,Unknown Variables Solved Via Solver,,s
+Water Purification System,A30,∙ Pressure drops through connecting pipes are neglected,,s
+Water Purification System,O30,N2(mol%) =,,s
+Water Purification System,P30,0.61,,n
+Water Purification System,U30,H3(kJ/kg) =,,s
+Water Purification System,V30,360,,n
+Water Purification System,X30,S5: Concentrated Brine,,s
+Water Purification System,AK30,Salt(%) =,,s
+Water Purification System,AL30,0,,n
+Water Purification System,BH30,Variable,,s
+Water Purification System,BI30,Description,,s
+Water Purification System,BJ30,Units,,s
+Water Purification System,A31,"∙ Hot Flue Gas Input is assumed  at 773 K, and the Flue Gas Output is assumed at 473 K",,s
+Water Purification System,O31,MW energy,,s
+Water Purification System,P31,18.79,,n
+Water Purification System,U31,Salt(%) =,,s
+Water Purification System,V31,3.987645244674598E-2,,n
+Water Purification System,X31,M5(t/y) =,,s
+Water Purification System,Y31,289457.27970260871,,n
+Water Purification System,AK31,Water(%) =,,s
+Water Purification System,AL31,1,,n
+Water Purification System,BH31,S1(M1),,s
+Water Purification System,BI31,Seawater feed flowrate,,s
+Water Purification System,BJ31,t/y,,s
+Water Purification System,U32,Water(%) =,,s
+Water Purification System,V32,0.96012354755325435,,n
+Water Purification System,X32,T5(K) =,,s
+Water Purification System,Y32,333,,n
+Water Purification System,BH32,S2(M2),,s
+Water Purification System,BI32,Vapour flowrate from E1,,s
+Water Purification System,BJ32,t/y,,s
+Water Purification System,X33,P5(bar) =,,s
+Water Purification System,Y33,0.2,,n
+Water Purification System,BC33, ,,s
+Water Purification System,BH33,S3(M3),,s
+Water Purification System,BI33,Brine flowrate leaving E1,,s
+Water Purification System,BJ33,t/y,,s
+Water Purification System,P34,S1: Seawater feed,,s
+Water Purification System,U34,S12: Flue Gas Output,,s
+Water Purification System,X34,H5(kJ/kg) =,,s
+Water Purification System,Y34,251,,n
+Water Purification System,BH34,Salt%3,,s
+Water Purification System,BI34,Salt Fraction in Stream 3,,s
+Water Purification System,BJ34,wt%,,s
+Water Purification System,U35,M12(t/y) =,,s
+Water Purification System,V35,577459.19999999995,65920*8.76,n
+Water Purification System,X35,Salt(%) =,,s
+Water Purification System,Y35,4.2363241144752158E-2,,n
+Water Purification System,BH35,Water%3,,s
+Water Purification System,BI35,Water Fraction in Stream 3,,s
+Water Purification System,BJ35,wt%,,s
+Water Purification System,P36,M1(t/y) =,,s
+Water Purification System,Q36,350352.87970260956,,n
+Water Purification System,U36,T12(K) =,,s
+Water Purification System,V36,473,,n
+Water Purification System,X36,Water(%) =,,s
+Water Purification System,Y36,0.95763675885524513,,n
+Water Purification System,BH36,S4(M4),,s
+Water Purification System,BI36,Vapour flowrate from E2,,s
+Water Purification System,BJ36,t/y,,s
+Water Purification System,CQ36,Design Assumptions and Justifications,,s
+Water Purification System,A37,Stream Table,,s
+Water Purification System,P37,T1(K) =,,s
+Water Purification System,Q37,298,,n
+Water Purification System,U37,P12(bar) =,,s
+Water Purification System,V37,1,,n
+Water Purification System,BH37,S5(M5),,s
+Water Purification System,BI37,Concentrated brine flowrate,,s
+Water Purification System,BJ37,t/y,,s
+Water Purification System,CQ37,Assumptions,,s
+Water Purification System,CR37,Justification,,s
+Water Purification System,A38,Stream,,s
+Water Purification System,B38,Description,,s
+Water Purification System,C38,M(t/y),,s
+Water Purification System,D38,T(K),,s
+Water Purification System,E38,P(bar),,s
+Water Purification System,F38,H(kJ/kg),,s
+Water Purification System,G38,Salt(%),,s
+Water Purification System,H38,Water(%),,s
+Water Purification System,I38,CO2(mol%),,s
+Water Purification System,J38,H20(mol%),,s
+Water Purification System,K38,N2(mol%),,s
+Water Purification System,P38,P1(bar) =,,s
+Water Purification System,Q38,1,,n
+Water Purification System,U38,H12(kJ/kg) =,,s
+Water Purification System,V38,540,,n
+Water Purification System,BH38,Salt%5,,s
+Water Purification System,BI38,Salt Fraction in Stream 5,,s
+Water Purification System,BJ38,wt%,,s
+Water Purification System,CQ38,The system operates under steady-state conditions,,s
+Water Purification System,CR38,"The desalination system is intended to run continuously under normal plant operation, allowing accumulation terms to be neglected",,s
+Water Purification System,A39,S1,,s
+Water Purification System,B39,Seawater Feed,,s
+Water Purification System,C39,350352.87970260956,Q36,n
+Water Purification System,D39,298,Q37,n
+Water Purification System,E39,1,Q38,n
+Water Purification System,F39,105,Q39,n
+Water Purification System,G39,3.5000000000000003E-2,Q40,n
+Water Purification System,H39,0.96499999999999997,Q41,n
+Water Purification System,I39,N/A,,s
+Water Purification System,J39,N/A,,s
+Water Purification System,K39,N/A,,s
+Water Purification System,P39,H1(kJ/kg) =,,s
+Water Purification System,Q39,105,,n
+Water Purification System,U39,C02(mol%) =,,s
+Water Purification System,V39,0.14000000000000001,,n
+Water Purification System,BH39,Water%5,,s
+Water Purification System,BI39,Water Fraction in Stream  5,,s
+Water Purification System,BJ39,wt%,,s
+Water Purification System,CQ39,No mass accumulation occurs within any unit ,,s
+Water Purification System,CR39,"Under steady-state conditions, the mass entering each unit is equal to the mass leaving the unit",,s
+Water Purification System,A40,S2,,s
+Water Purification System,B40,Heating Steam to E2,,s
+Water Purification System,C40,42844.360231383616,U7,n
+Water Purification System,D40,359,U8,n
+Water Purification System,E40,0.6,U9,n
+Water Purification System,F40,2653,U10,n
+Water Purification System,G40,0,U11,n
+Water Purification System,H40,1,U12,n
+Water Purification System,I40,N/A,,s
+Water Purification System,J40,N/A,,s
+Water Purification System,K40,N/A,,s
+Water Purification System,P40,Salt(%) =,,s
+Water Purification System,Q40,3.5000000000000003E-2,,n
+Water Purification System,U40,H2O(mol%) =,,s
+Water Purification System,V40,0.25,,n
+Water Purification System,BH40,S6(M6),,s
+Water Purification System,BI40,Condensed water flowrate,,s
+Water Purification System,BJ40,t/y,,s
+Water Purification System,CQ40,No energy accumulation occurs within any unit,,s
+Water Purification System,CR40,"Temperatures, pressures, and operating conditions are assumed constant with time",,s
+Water Purification System,A41,S3,,s
+Water Purification System,B41,Brine to E2,,s
+Water Purification System,C41,307508.51947122591,V27,n
+Water Purification System,D41,359,V28,n
+Water Purification System,E41,0.6,V29,n
+Water Purification System,F41,360,V30,n
+Water Purification System,G41,3.987645244674598E-2,V31,n
+Water Purification System,H41,0.96012354755325435,V32,n
+Water Purification System,I41,N/A,,s
+Water Purification System,J41,N/A,,s
+Water Purification System,K41,N/A,,s
+Water Purification System,P41,Water(%) =,,s
+Water Purification System,Q41,0.96499999999999997,,n
+Water Purification System,U41,N2(mol%) =,,s
+Water Purification System,V41,0.61,,n
+Water Purification System,BH41,S7(M7),,s
+Water Purification System,BI41,Condensed vapour flowrate,,s
+Water Purification System,BJ41,t/y,,s
+Water Purification System,CQ41,Sea water contains 3.5 wt% salt and 96.5 wt% water,,s
+Water Purification System,CR41,This represents a typical average seawater composition and provides the basis for the salt and water balance calculations,,s
+Water Purification System,A42,S4,,s
+Water Purification System,B42,Water Vapour,,s
+Water Purification System,C42,18051.239768614989,AC7,n
+Water Purification System,D42,333,AC8,n
+Water Purification System,E42,0.2,AC9,n
+Water Purification System,F42,2609,AC10,n
+Water Purification System,G42,0,AC11,n
+Water Purification System,H42,1,AC12,n
+Water Purification System,I42,N/A,,s
+Water Purification System,J42,N/A,,s
+Water Purification System,K42,N/A,,s
+Water Purification System,U42,MW energy to environment=,,s
+Water Purification System,X42,11.5 MW,,s
+Water Purification System,BH42,Q2,,s
+Water Purification System,BI42,Heat removed from Condenser,,s
+Water Purification System,BJ42,MW,,s
+Water Purification System,CQ42,Salt is non-volatile and remains entirely in the liquid phase,,s
+Water Purification System,CR42,Dissolved salts do not evaporate under the operating conditions considered in this system,,s
+Water Purification System,A43,S5,,s
+Water Purification System,B43,Concentrated Brine,,s
+Water Purification System,C43,289457.27970260871,Y31,n
+Water Purification System,D43,333,Y32,n
+Water Purification System,E43,0.2,Y33,n
+Water Purification System,F43,251,Y34,n
+Water Purification System,G43,4.2363241144752158E-2,Y35,n
+Water Purification System,H43,0.95763675885524513,Y36,n
+Water Purification System,I43,N/A,,s
+Water Purification System,J43,N/A,,s
+Water Purification System,K43,N/A,,s
+Water Purification System,BH43,Qtotal,,s
+Water Purification System,BI43,Total thermal energy needed,,s
+Water Purification System,BJ43,MW,,s
+Water Purification System,CQ43,Vapour streams leaving the evaporators consist of pure water vapour,,s
+Water Purification System,CR43,Thermal desalination separates water from dissolved salts through evaporation,,s
+Water Purification System,A44,S6,,s
+Water Purification System,B44,Freshwater Product,,s
+Water Purification System,C44,18051.239768614985,AG11,n
+Water Purification System,D44,333,AG12,n
+Water Purification System,E44,0.2,AG13,n
+Water Purification System,F44,251,AG14,n
+Water Purification System,G44,0,AG15,n
+Water Purification System,H44,1,AG16,n
+Water Purification System,I44,N/A,,s
+Water Purification System,J44,N/A,,s
+Water Purification System,K44,N/A,,s
+Water Purification System,CQ44,Condensed streams are treated as pure liquid water,,s
+Water Purification System,CR44,Salt carry-over during condensation is assumed negligible,,s
+Water Purification System,A45,S7,,s
+Water Purification System,B45,Condensate,,s
+Water Purification System,C45,42844.360231383616,AC19,n
+Water Purification System,D45,359,AC20,n
+Water Purification System,E45,0.6,AC21,n
+Water Purification System,F45,360,AC22,n
+Water Purification System,G45,0,AC23,n
+Water Purification System,H45,1,AC24,n
+Water Purification System,I45,N/A,,s
+Water Purification System,J45,N/A,,s
+Water Purification System,K45,N/A,,s
+Water Purification System,CQ45,Complete phase separation occurs within each evaporator,,s
+Water Purification System,CR45,Vapour and liquid streams are assumed to leave as separate phases with no entrainment,,s
+Water Purification System,A46,S8,,s
+Water Purification System,B46,Total Fresh Water,,s
+Water Purification System,C46,60895.6,AG19,n
+Water Purification System,D46,346,AG20,n
+Water Purification System,E46,0.2,AG21,n
+Water Purification System,F46,267,AG22,n
+Water Purification System,G46,0,AG23,n
+Water Purification System,H46,1,AG24,n
+Water Purification System,I46,N/A,,s
+Water Purification System,J46,N/A,,s
+Water Purification System,K46,N/A,,s
+Water Purification System,CQ46,Heat losses to the surroundings are neglected,,s
+Water Purification System,CR46,"The equipment is assumed to be adequately insulated, simplifying the energy balance calculations",,s
+Water Purification System,A47,S9,,s
+Water Purification System,B47,Boiler Feedwater,,s
+Water Purification System,C47,60808,AL13,n
+Water Purification System,D47,346,AL14,n
+Water Purification System,E47,0.2,AL15,n
+Water Purification System,F47,267,AL16,n
+Water Purification System,G47,0,AL17,n
+Water Purification System,H47,1,AL18,n
+Water Purification System,I47,N/A,,s
+Water Purification System,J47,N/A,,s
+Water Purification System,K47,N/A,,s
+Water Purification System,CQ47,Changes in kinetic energy are negligible,,s
+Water Purification System,CR47,Fluid velocities are small compared with the thermal energy transferred during evaporation and condensation,,s
+Water Purification System,A48,S10,,s
+Water Purification System,B48,Site Water,,s
+Water Purification System,C48,87.6,AL26,n
+Water Purification System,D48,346,AL27,n
+Water Purification System,E48,0.2,AL28,n
+Water Purification System,F48,267,AL29,n
+Water Purification System,G48,0,AL30,n
+Water Purification System,H48,1,AL31,n
+Water Purification System,I48,N/A,,s
+Water Purification System,J48,N/A,,s
+Water Purification System,K48,N/A,,s
+Water Purification System,Z48,Process Flow Diagram,,s
+Water Purification System,CQ48,Changes in potential energy are negligible ,,s
+Water Purification System,CR48,Elevation differences between process units are insignificant relative to enthalpy changes,,s
+Water Purification System,A49,S11,,s
+Water Purification System,B49,Hot Flue Gas Input,,s
+Water Purification System,C49,577459.19999999995,P24,n
+Water Purification System,D49,773,P25,n
+Water Purification System,E49,1,P26,n
+Water Purification System,F49,938,P27,n
+Water Purification System,G49,N/A,,s
+Water Purification System,H49,N/A,,s
+Water Purification System,I49,0.14000000000000001,,n
+Water Purification System,J49,0.25,,n
+Water Purification System,K49,0.61,,n
+Water Purification System,CQ49,Pressure losses through pipes and equipment are negligible,,s
+Water Purification System,CR49,Pressure drops are assumed small and have minimal influence on the overall system performance,,s
+Water Purification System,A50,S12,,s
+Water Purification System,B50,Flue Gas Output,,s
+Water Purification System,C50,577459.19999999995,V35,n
+Water Purification System,D50,473,V36,n
+Water Purification System,E50,1,V37,n
+Water Purification System,F50,540,V38,n
+Water Purification System,G50,N/A,,s
+Water Purification System,H50,N/A,,s
+Water Purification System,I50,0.14000000000000001,,n
+Water Purification System,J50,0.25,,n
+Water Purification System,K50,0.61,,n
+Water Purification System,CQ50,Ideal mixing occurs within the mixer,,s
+Water Purification System,CR50,"All incoming streams are assumed to combine completely, producing a uniform outlet composition and temperature",,s
+Water Purification System,CQ51,The splitter only divides flow and does not alter stream properties,,s
+Water Purification System,CR51,"Temperature, pressure, enthalpy, and composition remain unchanged across the splitter",,s
+Water Purification System,A52,Components Used,,s
+Water Purification System,CQ52,Evaporator 1 operates at 0.6 bar,,s
+Water Purification System,CR52,This pressure was selected as a design operating condition and used to determine steam-table properties,,s
+Water Purification System,A53,Components,,s
+Water Purification System,B53,Description,,s
+Water Purification System,CQ53,Evaporator 2 operates at 0.2 bar,,s
+Water Purification System,CR53,The lower pressure promotes evaporation at a lower temperature and improves heat recovery,,s
+Water Purification System,A54,M(t/y),,s
+Water Purification System,B54,Mass Flow Rate in tonnes per year,,s
+Water Purification System,CQ54,The condenser operates at 0.2 bar,,s
+Water Purification System,CR54,Matching the pressure of Evaporator 2 allows efficient condensation of the vapour stream.,,s
+Water Purification System,A55,T(K),,s
+Water Purification System,B55,Temperature in Kelvin,,s
+Water Purification System,CQ55,Thermodynamic properties are obtaind via steam tables,,s
+Water Purification System,CR55,"Steam tables provide reliable values for temperatures, pressures, and enthalpies required in the calculations.",,s
+Water Purification System,A56,P(bar),,s
+Water Purification System,B56,Pressure in bar,,s
+Water Purification System,CQ56,Linear interpolations is used where exact values  were not there,,s
+Water Purification System,CR56,Interpolation provides accurate estimates between tabulated steam-table values.,,s
+Water Purification System,A57,H(kJ/kg),,s
+Water Purification System,B57,Specific enthalpy of the stream,,s
+Water Purification System,CQ57,Recovered flue gas is the only external heat source,,s
+Water Purification System,CR57,The system was designed to maximise waste heat recovery from the steam power plant,,s
+Water Purification System,A58,Salt(%) ,,s
+Water Purification System,B58,Mass Fraction of Salt in the Liquid Stream,,s
+Water Purification System,CQ58,Evaporation and condensation effects are in the energy balances,,s
+Water Purification System,CR58,Phase changes are the primary mechanism of heat transfer within the desalination process,,s
+Water Purification System,A59,Water(%) ,,s
+Water Purification System,B59,Mass Fraction of Water in the Liquid Stream,,s
+Water Purification System,CQ59,The condenser condenses all incoming vapour stream,,s
+Water Purification System,CR59,This assumption maximises freshwater recovery and simplifies the mass balance calculations.,,s
+Water Purification System,A60,C02(mol%) ,,s
+Water Purification System,B60,Mole Fraction of Carbion Dioxide in the flue gas,,s
+Water Purification System,CQ60,The system must supply 60808 t/yr and 87.6 t/y of water to boiler and site,,s
+Water Purification System,CR60,These values were determined from the steam power plant requirements and form the design basis of the desalination system.,,s
+Water Purification System,A61,H2O(mol%) ,,s
+Water Purification System,B61,Mole Fraction of Water Vapour in the flue gas,,s
+Water Purification System,A62,N2(mol%) ,,s
+Water Purification System,B62,Mole Fraction of Nitrogen in the flue gas,,s
+Water Purification System,A64,Molecular Weight,,s
+Water Purification System,A65,CO2 =,,s
+Water Purification System,B65,44,44,n
+Water Purification System,C65,kg/kmol,,s
+Water Purification System,A66,H2O =,,s
+Water Purification System,B66,18,18,n
+Water Purification System,C66,kg/kmol,,s
+Water Purification System,A67,N2 = ,,s
+Water Purification System,B67,28,28,n
+Water Purification System,C67,kg/kmol,,s
+Water Purification System,A68,Mixture Composition,,s
+Water Purification System,A69,CO2 =,,s
+Water Purification System,B69,0.14000000000000001,0.14,n
+Water Purification System,C69,%,,s
+Water Purification System,A70,H2O =,,s
+Water Purification System,B70,0.25,0.25,n
+Water Purification System,C70,%,,s
+Water Purification System,A71,N2 = ,,s
+Water Purification System,B71,0.61,0.61,n
+Water Purification System,C71,%,,s
+Water Purification System,A72,Molecular Weight of the Mixture,,s
+Water Purification System,A73,Mwmix =,,s
+Water Purification System,B73,27.74,B69*B65+B70*B66+B67*B71,n
+Water Purification System,C73,kg/kmol,,s
+Water Purification System,A75,Final Values,,s
+Water Purification System,A76,Parameter,,s
+Water Purification System,B76,Value,,s
+Water Purification System,C76,Units,,s
+Water Purification System,A77,Required Water to Power Plant,,s
+Water Purification System,B77,60808,,n
+Water Purification System,C77,t/y,,s
+Water Purification System,A78,Freshwater for site,,s
+Water Purification System,B78,87.6,,n
+Water Purification System,C78,t/y,,s
+Water Purification System,A79,Total Fresh Water Produced,,s
+Water Purification System,B79,60895.6,,n
+Water Purification System,C79,t/y,,s
+Water Purification System,A80,Heat Input to Evaporator 1,,s
+Water Purification System,B80,7.29,,n
+Water Purification System,C80,MW,,s
+Water Purification System,A81,Heat Removed in Condenser,,s
+Water Purification System,B81,1.35,,n
+Water Purification System,C81,MW,,s
+Water Purification System,A82,Total Thermal Energy Required,,s
+Water Purification System,B82,8.64,,n
+Water Purification System,C82,MW,,s
+Water Purification System,A83,Seawater Feed Required,,s
+Water Purification System,B83,350353,,n
+Water Purification System,C83,t/y,,s
+Water Purification System,A84,Concentrated Brine Discharged,,s
+Water Purification System,B84,289457,,n
+Water Purification System,C84,t/y,,s
+Water Purification System,A86,Equipment,,s
+Water Purification System,A87,Unit,,s
+Water Purification System,B87,Function,,s
+Water Purification System,A88,Evaporator 1,,s
+Water Purification System,B88,Use flue gas heat to evaporate seawater,,s
+Water Purification System,A89,Evaporator 2,,s
+Water Purification System,B89,Uses vapour from evaporator 1 as the heating medium,,s
+Water Purification System,A90,Condenser,,s
+Water Purification System,B90,Condenses water vapour into fresh water,,s
+Water Purification System,A91,Mixer,,s
+Water Purification System,B91,Combines fresh water streams,,s
+Water Purification System,A92,Splitter,,s
+Water Purification System,B92,Divdes fresh water between the boiler and site,,s
+Water Purification System,A93,Heat Exchanger 1,,s
+Water Purification System,B93,Transfers heat from flue gas to evaporator 1,,s
+Water Purification System,A94,Heat Exchanger 2,,s
+Water Purification System,B94,Transfers latent heat from stage 1 vapour to stage 2,,s

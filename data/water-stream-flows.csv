@@ -1,0 +1,13 @@
+﻿stream,description,source_cell,saved_flow_t_per_year
+S1,Seawater feed,Q36,350352.87970260956
+S2,First effect vapour,U7,42844.360231383616
+S3,First effect brine,V27,307508.5194712259
+S4,Second effect vapour,AC7,18051.23976861499
+S5,Concentrated brine,Y31,289457.2797026087
+S6,Second effect condensate,AG11,18051.239768614985
+S7,First effect condensate,AC19,42844.360231383616
+S8,Total freshwater,AG19,60895.6
+S9,Boiler feedwater,AL13,60808.0
+S10,Site freshwater,AL26,87.6
+S11,Hot flue gas,P24,577459.2
+S12,Cooled flue gas,V35,577459.2

@@ -1,0 +1,7 @@
+﻿check,value,unit,basis
+overall mass residual,8.512870408594608e-10,t/y,Q36-Y31-AG19
+freshwater recovery,17.38121863068175,percent,AG19/Q36 * 100
+E1 duty implied by saved stream enthalpies,5.948189444911468,MW,(M2*h2+M3*h3-M1*h1)/31536000
+E2 brine-side duty implied by saved stream enthalpies,0.28685929578988906,MW,(M4*h4+M5*h5-M3*h3)/31536000
+E1 vapour condensation heat,3.115237126159393,MW,M2*(2653-360)/31536000
+flue gas sensible heat,7.287822222222222,MW,P24*(938-540)/31536000

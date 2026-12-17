@@ -1,0 +1,15 @@
+﻿cell,equation_description,saved_residual,formula_text_without_equals
+AV4,Liquid water/Saltwater balance,8.4983753367851023E-10,Q36-Y31-AL13-AL26
+AV5,Salt Balance,2.2484457495011156E-3,Q36*Q40-Y31*Y35
+AV6,Water Balance,-2.2484440938512762E-3,Q36*Q41-Y31*Y36-AL13-AL26
+AV8,Liquid Mass Balance,0,Q36-U7-V27
+AV9,Salt Balance,1.935927735758014E-3,Q36*Q40-V27*V31
+AV10,Water Balance,-1.9359278376214206E-3,Q36*Q41-(U7+V27*V32)
+AV11,Brine Composition Relationship,-3.3306690738754696E-16,1-V32-V31
+AV13,Condensation Balance,0,U7-AC19
+AV14,Salt Balance,3.1251801374310162E-4,V27*V31-Y31*Y35
+AV15,Water Balance,-3.1251489417627454E-4,V27*V32-AC7-Y31*Y36
+AV16,Brine Composition Relationship,2.6645352591003757E-15,1-Y35-Y36
+AV18,Mass Balance,0,AC7-AG11
+AV19,Energy Balance,0,AL5*3600000-(AC7/8.76)*(AC10-AG14)
+AV21,Liquid Balance,0,U7-AC19
